@@ -1,0 +1,57 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ShopPurchaseOverlay.uss?fileID=7433441132597879392&amp;guid=54521246b0bd82f48b811ebddabfb291&amp;type=3#ShopPurchaseOverlay"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="PurchaseOverlay" class="purchase-overlay">
+        <ui:VisualElement name="InfoContainer" class="info-card">
+            <ui:VisualElement class="info-card__header">
+                <ui:VisualElement class="info-card__header-text">
+                    <ui:Label text="Item Name" name="ItemNameText" class="info-card__title"/>
+                    <ui:Label text="Owned: 0" name="OwnedText" class="owned-pill"/>
+                </ui:VisualElement>
+                <ui:Image name="ItemIcon" source="project://database/Assets/Art/Placeholder%20Assets/Icons/apple.svg?fileID=7388822144124034973&amp;guid=00391201b3c054453a92c90a04bf404e&amp;type=3#apple" class="info-card__icon"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="attribute-row">
+                <ui:VisualElement class="attribute-row__icon-bg">
+                    <ui:Image name="AttributeIcon" source="project://database/Assets/Art/Placeholder%20Assets/Icons/lightning.svg?fileID=7388822144124034973&amp;guid=8bd176d9598a54a14af12a6ca2d3d362&amp;type=3#lightning" class="attribute-row__icon"/>
+                </ui:VisualElement>
+                <ui:Label text="Description" name="DescriptionText" class="attribute-row__text"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="PurchaseCard" class="purchase-card">
+            <ui:VisualElement name="SliderContainer" class="purchase-row">
+                <ui:Label text="Quantity" class="purchase-row__label"/>
+                <ui:VisualElement class="quantity-control">
+                    <ui:Button text="-" name="DecreaseAmountButton" class="quantity-btn"/>
+                    <ui:Label text="1" name="SelectedAmountText" class="quantity-value"/>
+                    <ui:Button text="+" name="IncreaseAmountButton" class="quantity-btn"/>
+                </ui:VisualElement>
+                <ui:SliderInt value="1" high-value="10" low-value="1" name="ItemAmountSlider" style="display: none;"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="purchase-row">
+                <ui:Label text="Total" class="purchase-row__label"/>
+                <ui:VisualElement name="CostContainer" class="cost-pill">
+                    <ui:Image source="project://database/Assets/Resources/Icons/Coin.svg?fileID=7388822144124034973&amp;guid=d5dff9f42b4024ff78cb924695425459&amp;type=3#Coin" class="cost-pill__icon"/>
+                    <ui:Label text="0" name="CostText" class="cost-pill__text"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="ButtonsContainer" class="purchase-buttons">
+                <ui:Button text="Cancel" name="CancelPurchaseButton" class="btn btn--cancel"/>
+                <ui:Button text="Buy" name="ConfirmPurchaseButton" class="btn btn--buy"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="ConfirmationOverlay" class="closed confirmation-overlay">
+        <ui:VisualElement class="confirmation-overlay__content">
+            <ui:Label text="Added to your bag!" class="confirmation-overlay__title"/>
+            <ui:Label text="Item Name" name="ConfirmationItemName" class="confirmation-overlay__subtitle"/>
+            <ui:VisualElement class="confirmation-overlay__hex">
+                <ui:VisualElement class="confirmation-overlay__hex-bg" style="background-image: resource(&quot;Icons/hexagon-white-border-gray&quot;);"/>
+                <ui:Image source="project://database/Assets/Art/Placeholder%20Assets/Icons/apple.svg?fileID=7388822144124034973&amp;guid=00391201b3c054453a92c90a04bf404e&amp;type=3#apple" name="ConfirmationIcon" class="confirmation-overlay__hex-icon"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="confirmation-overlay__buttons">
+                <ui:Button text="Use item" name="UseOnVippetButton" class="btn btn--buy confirmation-overlay__btn"/>
+                <ui:Button text="Continue shopping" name="ContinueShoppingButton" class="btn btn--cancel confirmation-overlay__btn"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

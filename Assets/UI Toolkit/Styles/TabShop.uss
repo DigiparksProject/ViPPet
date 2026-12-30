@@ -1,0 +1,220 @@
+﻿:root {
+    flex-grow: 1;
+}
+
+.hidden, .closed {
+    display: none;
+}
+
+.shop-screen {
+    flex-grow: 1;
+    margin-top: 7%;
+}
+
+.shop-info-header {
+    background-color: var(--color--info-header);
+}
+
+.shop-inventory {
+    height: 45%;
+    flex-shrink: 0;
+}
+
+.shop-category-tabs {
+    height: 21%;
+    flex-direction: row;
+    align-items: flex-end;
+    padding-left: 10%;
+}
+
+.shop-category-tab {
+    height: 70%;
+    width: 18%;
+    max-width: 164px;
+    margin: 0 6px 0 0;
+    align-items: center;
+    justify-content: center;
+    background-color: #142f39;
+    border-top-width: 8px;
+    border-right-width: 8px;
+    border-bottom-width: 8px;
+    border-left-width: 8px;
+    border-top-color: #142f39;
+    border-right-color: #142f39;
+    border-bottom-color: #142f39;
+    border-left-color: #142f39;
+    border-bottom-width: 0;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    transition-property: height;
+    transition-duration: 180ms;
+}
+
+.shop-category-tab:hover,
+.shop-category-tab.tab-selected {
+    background-color: #364e59;
+}
+
+.shop-category-tab.tab-selected {
+    height: 100%;
+}
+
+.shop-category-icon {
+    width: 82%;
+    height: 84%;
+}
+
+.shop-list {
+    flex-grow: 1;
+    min-height: 0;
+}
+
+.shop-list .unity-scroll-view__vertical-scroller {
+    width: 22px;
+    margin: 0 0 0 14px;
+}
+
+.shop-list .unity-scroller__low-button,
+.shop-list .unity-scroller__high-button,
+.shop-list .unity-base-slider__dragger-border {
+    display: none;
+}
+
+.shop-list .unity-base-slider__tracker {
+    left: 0;
+    right: 0;
+    width: auto;
+    background-color: #142f39;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+    border-bottom-left-radius: 11px;
+}
+
+.shop-list .unity-base-slider__dragger {
+    left: 5px;
+    right: 5px;
+    width: auto;
+    background-color: #80b4cd;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+}
+
+.shop-item-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    min-height: 150px;
+    margin: 0 0 16px;
+    padding: 6px 2%;
+    background-color: #fff;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-color: transparent;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    border-left-color: transparent;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.shop-item-card:hover {
+    background-color: #f4f9fb;
+}
+
+.selected .shop-item-card {
+    border-top-color: var(--color--primary);
+    border-right-color: var(--color--primary);
+    border-bottom-color: var(--color--primary);
+    border-left-color: var(--color--primary);
+}
+
+.shop-item-icon {
+    flex-shrink: 0;
+    width: 17%;
+    max-width: 132px;
+    height: 132px;
+}
+
+.shop-item-info {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0 2%;
+    justify-content: center;
+}
+
+.shop-item-name,
+.shop-item-description {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+.shop-item-name {
+    color: #171d22;
+    font-size: 34px;
+    -unity-font-style: bold;
+}
+
+.shop-item-description {
+    margin-top: 6px;
+    color: #575e64;
+    font-size: 23px;
+}
+
+.shop-item-price {
+    flex-shrink: 0;
+    min-width: 120px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 10px 14px;
+    background-color: #ef641d;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.shop-item-price:hover {
+    background-color: #d95010;
+}
+
+.shop-item-coin {
+    width: 38px;
+    height: 38px;
+    margin-right: 8px;
+}
+
+.shop-item-cost {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: 30px;
+    -unity-font-style: bold;
+}

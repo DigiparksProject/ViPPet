@@ -1,0 +1,194 @@
+#tabStartRoot {
+    flex-grow: 1;
+
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Collapsed needs view: one dot per need, a low need grows into a red "!" badge. */
+#needsDotsRow {
+    margin-top: 5%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.needDot {
+    width: 36px;
+    height: 36px;
+    margin: 0 8px;
+    border-radius: 50%;
+    border-width: 4px;
+    border-color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+    transition: width 0.2s, height 0.2s, background-color 0.2s;
+}
+
+/* Same colors as the radials in TabStart.uxml. */
+#hungryDot { background-color: #FF6B35; }
+#happyDot { background-color: #FFD700; }
+#sleepDot { background-color: #7B68EE; }
+#socialDot { background-color: #32CD32; }
+#hygieneDot { background-color: #FF69B4; }
+
+/* Scoped under the row id so it outranks the per-dot #id colors above. */
+#needsDotsRow .needDot.low {
+    width: 60px;
+    height: 60px;
+    border-width: 5px;
+    background-color: #E53935;
+}
+
+.needDotAlert {
+    display: none;
+    margin: 0;
+    padding: 0;
+    font-size: 36px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(255, 255, 255);
+}
+
+.needDot.low .needDotAlert {
+    display: flex;
+}
+
+/* Expanded state swaps the dots for the radial panel. */
+.needsExpanded #needsDotsRow {
+    display: none;
+}
+
+.needsExpanded #needsStatsContainer {
+    display: flex;
+}
+
+#needsStatsContainer {
+    display: none;
+    width: 90%;
+    margin-top: 5%;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+
+    /* Sides wider than top/bottom: the slanted corners take up to 48px off each side. */
+    padding: 30px 64px;
+    row-gap: 30px;
+
+    /* TiltedBox (tilt-card + tilt--light in TabStart.uxml) draws the shape, in the same
+       colours as the old rounded panel. No background-color / border / border-radius here. */
+    --tilt-fill: rgba(255, 255, 255, 0.9);
+    --tilt-border-color: rgba(124, 141, 166, 0.7);
+    --tilt-border-width: 2;
+    --tilt-shadow-color: rgba(0, 0, 0, 0);
+}
+
+/* Full-width row that places the bubble; the bubble inside is a normal flex child,
+   so it sizes to its wrapped text (an absolute bubble collapsed to one word per line). */
+#chatBubbleRow {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 60%;
+    align-items: center;
+}
+
+/* The tutorial bubble (TutorialOverlay) replaces the chat bubble while it runs. */
+.tutorialActive #chatBubbleRow {
+    display: none;
+}
+
+/* Mirrors the pet bubble in TabChat.uss (.chatMessage.pet .chatBubble). */
+#chatButton {
+    max-width: 80%;
+    padding: 40px 60px;
+    background-color: var(--color--background--white);
+    border-width: 4px;
+    border-color: var(--color--secondary);
+    border-radius: var(--border--radius--large);
+}
+
+#chatButtonText {
+    margin: 0;
+    padding: 0;
+    font-size: 48px;
+    color: var(--color--text--dark);
+    white-space: normal;
+    /* Wide enough for ". . ." so the bubble doesn't jump while the dots cycle. */
+    min-width: 120px;
+}
+
+/* Thinking dots, same look as .chatText.typing in TabChat.uss. */
+#chatButtonText.typing {
+    -unity-font-style: bold;
+    color: var(--color--secondary);
+}
+
+#chatButton:hover {
+    background-color: rgb(235, 235, 235);
+}
+
+#chatButton:active {
+    background-color: rgb(215, 215, 215);
+}
+
+/* Same V-tail trick as .chatTail; background must track the button states. */
+.chatButtonTail {
+    position: absolute;
+    bottom: -20px;
+    /* Centered under the bubble: half the 36px width pulled back. */
+    left: 50%;
+    margin-left: -18px;
+    width: 36px;
+    height: 36px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-color: var(--color--secondary);
+    background-color: var(--color--background--white);
+    rotate: 45deg;
+}
+
+/* Action button under the line (e.g. "Quest"), built by ChatActionButton.
+   Same size as .chatAction in TabChat.uss, centered like the bubble's text. */
+#chatButton .chatAction {
+    width: auto;
+    align-self: center;
+    margin: 20px 0 0 0;
+}
+
+#chatButton .chatAction .hexContainer {
+    width: 100px;
+    height: 100px;
+}
+
+#chatButton .chatAction .tabIcon {
+    width: 50px;
+    height: 50px;
+}
+
+#chatButton .chatAction .newTextLabel {
+    font-size: 30px;
+    margin-top: 4px;
+}
+
+#chatButton:hover .chatButtonTail {
+    background-color: rgb(235, 235, 235);
+}
+
+#chatButton:active .chatButtonTail {
+    background-color: rgb(215, 215, 215);
+}
+
+RadialProgress {
+    width: 128px;
+    height: 128px;
+}

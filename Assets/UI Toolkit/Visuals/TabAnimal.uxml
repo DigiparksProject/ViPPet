@@ -1,0 +1,31 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="BottomTabButton" src="project://database/Assets/UI%20Toolkit/Visuals/BottomTabButton.uxml?fileID=9197481963319205126&amp;guid=19a9adb9bffa11b4fad097f47e8939ea&amp;type=3#BottomTabButton"/>
+    <ui:Template name="HexagonButton" src="project://database/Assets/UI%20Toolkit/Visuals/HexagonButton.uxml?fileID=9197481963319205126&amp;guid=ebadbf3b7ec03e446987674facbd826e&amp;type=3#HexagonButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabAnimal.uss?fileID=7433441132597879392&amp;guid=a1de3955d1a9d50489680a1933b663b4&amp;type=3#TabAnimal"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/HexagonButton.uss?fileID=7433441132597879392&amp;guid=41beb0c1b7e85384788b92571dc36199&amp;type=3#HexagonButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/BottomTabButton.uss?fileID=7433441132597879392&amp;guid=fafdfb47fef0d5f419b788c17fc71556&amp;type=3#BottomTabButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TiltedBox.uss?fileID=7433441132597879392&amp;guid=e1154416ee094fcd97d9d90446c91ed5&amp;type=3#TiltedBox"/>
+    <ui:VisualElement name="panelAnimal">
+        <ui:VisualElement name="panelHome" style="padding-right: 5%; padding-left: 5%;">
+            <ui:VisualElement name="foodContainer">
+                <ui:Instance template="HexagonButton" name="firstPinButton" class="food lower"/>
+                <ui:Instance template="HexagonButton" name="secondPinButton" class="food"/>
+                <ui:Instance template="HexagonButton" name="thirdPinButton" class="food higher"/>
+                <ui:Instance template="HexagonButton" name="fourthPinButton" class="food"/>
+                <ui:Instance template="HexagonButton" name="fifthPinButton" class="food lower"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="mainHexButtonsContainer">
+                <ui:Instance template="BottomTabButton" name="backpackButton"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <!-- Shown briefly after an item is used; code displays only the affected needs. -->
+        <TiltedBox name="needsPopup" class="tilt-card tilt--light" picking-mode="Ignore">
+            <RadialProgress name="hungryRadial" color="#FF6B35" picking-mode="Ignore"/>
+            <RadialProgress name="happyRadial" color="#FFD700" picking-mode="Ignore"/>
+            <RadialProgress name="sleepRadial" color="#7B68EE" picking-mode="Ignore"/>
+            <RadialProgress name="socialRadial" color="#32CD32" picking-mode="Ignore"/>
+            <RadialProgress name="hygieneRadial" color="#FF69B4" picking-mode="Ignore"/>
+        </TiltedBox>
+    </ui:VisualElement>
+</ui:UXML>

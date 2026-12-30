@@ -1,0 +1,49 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabShop.uss?fileID=7433441132597879392&amp;guid=79948788d49d2844f82631c11d39799d&amp;type=3#TabShop"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ShopAndCloset.uss?fileID=7433441132597879392&amp;guid=54978053165e434a9177592fb9a0e270&amp;type=3#ShopAndCloset"/>
+    <ui:VisualElement class="shop-screen">
+        <ui:VisualElement name="TopContainer" class="shop-badge" picking-mode="Ignore">
+            <ui:VisualElement class="shop-badge-frame">
+                <ui:Image name="ShopIcon" class="shop-badge-icon" source="project://database/Assets/Resources/Icons/shop-icon.svg?fileID=7388822144124034973&amp;guid=01f99f21763d12344993006929ab26e5&amp;type=3#shop-icon"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="shop-badge-title" picking-mode="Ignore">
+                <ui:Label text="SHOP" name="ShopHeader" class="shop-title-text" picking-mode="Ignore"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1; padding-left: 5%; padding-right: 5%; justify-content: flex-start;">
+            <ui:VisualElement name="ShopItemInfoContainer" class="hidden" style="background-color: rgb(217, 217, 217); border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; overflow: hidden; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-top-color: rgb(151, 168, 184); border-right-color: rgb(151, 168, 184); border-bottom-color: rgb(151, 168, 184); border-left-color: rgb(151, 168, 184);">
+                <ui:VisualElement name="ShopInfoHeader" class="shop-info-header" style="padding-left: 6%; padding-right: 6%; padding-top: 4%; padding-bottom: 4%;">
+                    <ui:Label text="Item Name" name="ShopInfoItemName" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 40px; white-space: normal;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="ShopInfoBody" style="padding: 6%;">
+                    <ui:Label text="Owned: 0" name="ShopInfoOwnedText" style="align-self: flex-start; background-color: rgb(40, 47, 53); color: rgb(242, 242, 242); font-size: 20px; -unity-font-style: bold; padding: 8px 18px; border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px; margin-bottom: 20px;"/>
+                    <ui:Label text="Description" name="ShopInfoDescriptionText" style="color: rgb(60, 60, 60); font-size: 24px; white-space: normal;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="InventoryPanel" class="shop-inventory">
+            <ui:VisualElement class="shop-category-tabs">
+                <ui:Button name="FirstTabButton" class="shop-category-tab" tooltip="Equipables">
+                    <ui:Image class="shop-category-icon" source="project://database/Assets/Resources/Icons/ShopShirt.svg?fileID=7388822144124034973&amp;guid=4f70e63e975e4c0f94daf2aa65b27e12&amp;type=3#ShopShirt" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="SecondTabButton" class="shop-category-tab" tooltip="Consumables">
+                    <ui:Image class="shop-category-icon" source="project://database/Assets/Art/Placeholder%20Assets/Icons/apple.svg?fileID=7388822144124034973&amp;guid=00391201b3c054453a92c90a04bf404e&amp;type=3#apple" picking-mode="Ignore"/>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="ScrollViewsContainer" class="shop-list-panel">
+                <ui:VisualElement class="shop-category-title" picking-mode="Ignore">
+                    <ui:VisualElement picking-mode="Ignore">
+                        <ui:Label name="ShopCategoryTitle" class="shop-title-text" picking-mode="Ignore"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:ScrollView mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" name="EquipablesList" class="shop-list closed">
+                    <ui:VisualElement name="EquipablesGrid"/>
+                </ui:ScrollView>
+                <ui:ScrollView mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" name="ConsumablesList" class="shop-list closed">
+                    <ui:VisualElement name="ConsumablesGrid"/>
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

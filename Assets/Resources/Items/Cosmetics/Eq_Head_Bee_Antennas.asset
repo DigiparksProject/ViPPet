@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Eq_Head_Bee_Antennas
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 1
+  IsConsumable: 0
+  id: 103
+  displayName: Antennas
+  type: 0
+  icon: {fileID: 7388822144124034973, guid: e270e500c00436a4ea65b852a927a89b, type: 3}
+  description: A buzzing set of antennas.
+  pinnableToHomescreen: 0
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 0}
+  effects: []
+  equipmentSlotUsed: 1
+  equipableModelPrefab: {fileID: 3523273794716342155, guid: 41b242f2004395646b87fd58065ea7bc, type: 3}

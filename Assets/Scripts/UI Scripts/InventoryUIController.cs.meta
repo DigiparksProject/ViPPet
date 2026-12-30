@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1c170130d3feddd46a12135e38fae40b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - inventorySystem: {instanceID: 0}
+  - inventorySlotTemplate: {fileID: 9197481963319205126, guid: 14dfd4d477988bd44aadda9faf8b6488, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

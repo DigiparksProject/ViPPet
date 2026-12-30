@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/StatBar.uss?fileID=7433441132597879392&amp;guid=badfdd59a235b4655980758ad2a2bb7d&amp;type=3#StatBar"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="statbar-root">
+        <ui:VisualElement name="statbar-icon-wrapper">
+            <ui:VisualElement name="statbar-icon"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="statbar-wrapper">
+            <ui:Label name="statbar-label" text="Stat"/>
+            <ui:VisualElement name="statbar-track">
+                <ui:VisualElement name="statbar-dots"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

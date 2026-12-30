@@ -1,0 +1,158 @@
+.hidden {
+    display: none;
+}
+
+/* Full-screen layer. */
+.fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* Each stage of the flow covers the whole screen and fades in and out. */
+.stage-panel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    transition-property: opacity, translate;
+    transition-duration: 0.35s, 0.35s;
+    transition-timing-function: ease-out-cubic, ease-out-cubic;
+}
+
+.stage-panel--out {
+    opacity: 0;
+    translate: 0 40px;
+}
+
+/* Smaller elements that fade in and out (the hint, the arrows). */
+.fade {
+    transition-property: opacity;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.fade--out {
+    opacity: 0;
+}
+
+/* Big outlined text near the bottom ("Click to break", "Name your buddy"). */
+.stage-label {
+    font-size: 90px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: rgb(160, 172, 178);
+    -unity-text-outline-width: 4px;
+    -unity-text-outline-color: rgb(30, 50, 60);
+}
+
+/* ---------- Egg selection ---------- */
+
+.hint-label {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 18%;
+}
+
+/* Starts 20% down so the arrows sit level with the egg's middle (about 60% down the screen). */
+.cycle-buttons {
+    top: 20%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+/* Background and border are set inline on the buttons, so the theme's hover/pressed colors can't show up. */
+.carousel-arrow {
+    width: 150px;
+    height: 170px;
+    margin: 0;
+    padding: 24px;
+    transition-property: scale;
+    transition-duration: 0.1s;
+}
+
+.carousel-arrow:active {
+    scale: 0.85 0.85;
+}
+
+.carousel-arrow:disabled {
+    opacity: 0.35;
+}
+
+.carousel-arrow__glyph {
+    flex-grow: 1;
+    --arrow-fill-color: rgb(246, 100, 28);
+    --arrow-outline-color: rgb(30, 50, 60);
+    --arrow-outline-width: 10;
+}
+
+/* ---------- Naming ---------- */
+
+/* Just below the vippet's feet (about 70% down the screen in the naming view). */
+.name-container {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 14%;
+    align-items: center;
+}
+
+.name-field {
+    width: 66%;
+    height: 96px;
+    margin: 0 0 20px 0;
+}
+
+.name-field .unity-base-text-field__input {
+    background-color: rgb(255, 255, 255);
+    border-width: 0;
+    border-radius: 20px;
+    padding: 0 30px;
+    font-size: 48px;
+    color: rgb(26, 26, 26);
+    -unity-text-align: middle-center;
+}
+
+.confirm-button {
+    position: absolute;
+    left: 20%;
+    right: 20%;
+    bottom: 4.5%;
+    height: 140px;
+    margin: 0;
+    font-size: 56px;
+    -unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    border-top-width: 0;
+    border-left-width: 2px;
+    border-right-width: 10px;
+    border-bottom-width: 10px;
+    border-radius: 24px;
+    transition-property: opacity, scale;
+    transition-duration: 0.25s, 0.25s;
+    transition-timing-function: ease-out-cubic, ease-out-back;
+}
+
+.confirm-button:active {
+    scale: 0.95 0.95;
+}
+
+.confirm-button--hidden {
+    opacity: 0;
+    scale: 0.9 0.9;
+}
+
+/* ---------- Hatching ---------- */
+
+/* White flash while the egg bursts. Its opacity is animated by EggHatchSequence. */
+.flash-overlay {
+    background-color: rgb(255, 255, 255);
+    opacity: 0;
+}

@@ -1,0 +1,116 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="HexagonButton" src="project://database/Assets/UI%20Toolkit/Visuals/HexagonButton.uxml?fileID=9197481963319205126&amp;guid=ebadbf3b7ec03e446987674facbd826e&amp;type=3#HexagonButton"/>
+    <ui:Template name="MapTutorialCard" src="project://database/Assets/UI%20Toolkit/Visuals/MapTutorialCard.uxml?fileID=9197481963319205126&amp;guid=5e0c4a8f2b7d4c19b3e6a1f9d8c2b074&amp;type=3#MapTutorialCard"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/MapUI.uss?fileID=7433441132597879392&amp;guid=ffb3a6e719d544f97be2c102e1e631c8&amp;type=3#MapUI"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/HexagonButton.uss?fileID=7433441132597879392&amp;guid=41beb0c1b7e85384788b92571dc36199&amp;type=3#HexagonButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TiltedBox.uss?fileID=7433441132597879392&amp;guid=e1154416ee094fcd97d9d90446c91ed5&amp;type=3#TiltedBox"/>
+    <ui:VisualElement name="MapContainer" style="flex-grow: 1; width: 100%; flex-direction: column; justify-content: center; align-items: center;">
+        <ui:VisualElement name="MyWindowWrapper" style="display: none;">
+            <TiltedBox name="MyWindow" class="dialog tilt-card tilt--dark">
+                <ui:VisualElement name="InfoTabContent">
+                    <ui:VisualElement class="card-top-row">
+                        <ui:VisualElement class="reward-row">
+                            <ui:Label text="Belöning" class="reward-label"/>
+                            <ui:Label text="|" class="separator"/>
+                            <ui:VisualElement name="DialogRewardList" class="quest-popup-reward-list"/>
+                        </ui:VisualElement>
+                        <ui:Button name="CloseButton" text="✕" class="close-button"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="divider"/>
+                    <ui:Label name="TitleLabel" text="Map point" class="dialog-title"/>
+                    <ui:Label name="DescriptionLabel" text="very short lorem ipsum" class="dialog-text"/>
+                    <ui:VisualElement class="dialog-buttons">
+                        <ui:Instance template="HexagonButton" name="StartButton" class="startButton"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="HighscoresTabContent" style="display: none;">
+                    <ui:Label text="Poängtavla" class="leaderboard-title"/>
+                    <ui:ScrollView name="HighscoresList">
+                        <ui:VisualElement class="leaderboard-first">
+                            <ui:VisualElement class="leaderboard-preview large-preview">
+                                <ui:Image name="FirstPlaceRender" class="leaderboard-render"/>
+                                <ui:Label text="1st" class="placement-label"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="leaderboard-footer">
+                                <ui:Label name="lb-name-0" text="Player name" class="leaderboard-name"/>
+                                <ui:Label name="lb-score-0" text="00" class="leaderboard-score"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="leaderboard-top-row">
+                            <ui:VisualElement class="leaderboard-small-card">
+                                <ui:VisualElement class="leaderboard-preview small-preview">
+                                    <ui:Image name="SecondPlaceRender" class="leaderboard-render"/>
+                                    <ui:Label text="2nd" class="placement-label"/>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="leaderboard-footer">
+                                    <ui:Label name="lb-name-1" text="Player name" class="leaderboard-name"/>
+                                    <ui:Label name="lb-score-1" text="00" class="leaderboard-score"/>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="leaderboard-small-card">
+                                <ui:VisualElement class="leaderboard-preview small-preview">
+                                    <ui:Image name="ThirdPlaceRender" class="leaderboard-render"/>
+                                    <ui:Label text="3rd" class="placement-label"/>
+                                </ui:VisualElement>
+                                <ui:VisualElement class="leaderboard-footer">
+                                    <ui:Label name="lb-name-2" text="Player name" class="leaderboard-name"/>
+                                    <ui:Label name="lb-score-2" text="00" class="leaderboard-score"/>
+                                </ui:VisualElement>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="leaderboard-list">
+                            <ui:VisualElement class="leaderboard-list-row">
+                                <ui:VisualElement class="leaderboard-list-row-start">
+                                    <ui:Label text="4" class="list-rank"/>
+                                    <ui:Label name="lb-name-3" text="Player name" class="leaderboard-name"/>
+                                </ui:VisualElement>
+                                <ui:Label name="lb-score-3" text="00" class="leaderboard-score"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="leaderboard-list-row">
+                                <ui:VisualElement class="leaderboard-list-row-start">
+                                    <ui:Label text="5" class="list-rank"/>
+                                    <ui:Label name="lb-name-4" text="Player name" class="leaderboard-name"/>
+                                </ui:VisualElement>
+                                <ui:Label name="lb-score-4" text="00" class="leaderboard-score"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="leaderboard-list-row">
+                                <ui:VisualElement class="leaderboard-list-row-start">
+                                    <ui:Label text="6" class="list-rank"/>
+                                    <ui:Label name="lb-name-5" text="Player name" class="leaderboard-name"/>
+                                </ui:VisualElement>
+                                <ui:Label name="lb-score-5" text="00" class="leaderboard-score"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+            </TiltedBox>
+            <ui:VisualElement name="TabsRow" class="tabs-row">
+                <ui:Button name="InfoTabButton" text="Info" class="tab-button tab-button-active"/>
+                <ui:Button name="HighscoresTabButton" text="Highscores" class="tab-button"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="map-camera-container">
+            <ui:VisualElement name="map-camera-topview-container">
+                <ui:Image name="topViewCameraButton" class="map-camera-icon" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/map.svg?fileID=7388822144124034973&amp;guid=927d580216ab8fc4fb23605c51c11059&amp;type=3#map&quot;);"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="map-camera-goview-container">
+                <ui:Image name="goViewCameraButton" class="map-camera-icon" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/globe.svg?fileID=7388822144124034973&amp;guid=01fecace848a55b479901ff69f6c94e6&amp;type=3#globe&quot;);"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <TiltedBox name="QuestInfoPopup" class="quest-popup tilt-card tilt--dark" style="display: none;">
+            <ui:VisualElement class="quest-popup-icon-frame" style="background-image: url(&quot;project://database/Assets/Resources/Icons/hexagon-white-border-gray.svg?fileID=7388822144124034973&amp;guid=de2be6d6fcc854ecd88e81eeb7381019&amp;type=3#hexagon-white-border-gray&quot;);">
+                <ui:Image name="QuestPopupIcon" class="quest-popup-icon" style="background-image: url(&quot;project://database/Assets/Resources/Icons/questmap.svg?fileID=7388822144124034973&amp;guid=bdf1a8533caa3ac449c5730cb82b2f68&amp;type=3#questmap&quot;);"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="quest-popup-info">
+                <ui:Label name="QuestPopupTitle" text="Quest" class="quest-popup-title"/>
+                <ui:Label name="QuestPopupWalkTime" text="-- min walk" class="quest-popup-subtitle"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="quest-popup-rewards">
+                <ui:Label text="Rewards" class="quest-popup-rewards-title"/>
+                <ui:VisualElement name="QuestPopupRewardList" class="quest-popup-reward-list"/>
+            </ui:VisualElement>
+        </TiltedBox>
+    </ui:VisualElement>
+    <ui:Instance template="MapTutorialCard" name="mapTutorialHost" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;"/>
+</ui:UXML>

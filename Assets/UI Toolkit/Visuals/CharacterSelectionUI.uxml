@@ -1,0 +1,28 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterSelectionStyle.uss?fileID=7433441132597879392&amp;guid=6b4ffeda7ff5db64eaed3e7bddf33916&amp;type=3#CharacterSelectionStyle"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="SelectEggPanel" class="stage-panel">
+        <ui:VisualElement name="RenderTextureContainer" class="fill"/>
+        <ui:VisualElement name="CycleButtonsContainer" picking-mode="Ignore" class="fill cycle-buttons fade">
+            <ui:Button name="PreviousButton" class="carousel-arrow" style="background-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;">
+                <TriangleArrow direction="Left" picking-mode="Ignore" class="carousel-arrow__glyph"/>
+            </ui:Button>
+            <ui:Button name="NextButton" class="carousel-arrow" style="background-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0;">
+                <TriangleArrow direction="Right" picking-mode="Ignore" class="carousel-arrow__glyph"/>
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:Label text="Click to break" name="HintText" picking-mode="Ignore" class="stage-label hint-label fade"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="NameVippetPanel" class="stage-panel stage-panel--out hidden">
+        <ui:VisualElement name="NameContainer" class="name-container">
+            <ui:TextField name="NameField" data-source-type="VippetSelectionManager, Assembly-CSharp" keyboard-type="Default" max-length="16" value="" placeholder-text="Enter name" class="name-field">
+                <Bindings>
+                    <ui:DataBinding property="value" data-source-path="vippetName" binding-mode="TwoWay"/>
+                </Bindings>
+            </ui:TextField>
+            <ui:Label text="Name your buddy" name="NamePrompt" picking-mode="Ignore" class="stage-label"/>
+        </ui:VisualElement>
+        <ui:Button text="Confirm" name="ConfirmButton" class="confirm-button confirm-button--hidden" style="background-color: rgb(246, 100, 28); border-left-color: rgb(41, 47, 53); border-right-color: rgb(41, 47, 53); border-top-color: rgb(41, 47, 53); border-bottom-color: rgb(41, 47, 53);"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="FlashOverlay" picking-mode="Ignore" class="fill flash-overlay"/>
+</ui:UXML>

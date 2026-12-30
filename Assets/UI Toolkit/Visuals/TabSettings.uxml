@@ -1,0 +1,64 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabSettings.uss?fileID=7433441132597879392&amp;guid=a5c9590830d29784581517657c14fd4a&amp;type=3#TabSettings"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="settings-root">
+        <ui:VisualElement name="TopContainer">
+            <ui:VisualElement name="settings-icon-box">
+                <ui:Image name="SettingsIcon" source="project://database/Assets/Resources/Icons/cog.svg?fileID=7388822144124034973&amp;guid=9e3767c407a4f0d478b1578857b354fd&amp;type=3#cog" tint-color="rgb(255, 255, 255)"/>
+            </ui:VisualElement>
+            <ui:Label text="Settings" name="tab-title"/>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;"/>
+        <ui:VisualElement name="settings-panel">
+            <ui:VisualElement name="settings-tabs-row">
+                <ui:VisualElement name="sound-tab">
+                    <ui:Label text="Sound" name="sound-tab-label"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="setting-row-header sound-row">
+                <ui:Label text="Sound" class="setting-label"/>
+                <ui:VisualElement class="sound-toggle">
+                    <ui:Button text="On" name="SoundOnButton" class="sound-toggle-btn"/>
+                    <ui:Button text="Off" name="SoundOffButton" class="sound-toggle-btn"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="SlidersContainer">
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement class="setting-row-header">
+                        <ui:Label text="Sound effects" class="setting-label"/>
+                        <ui:Label text="100" name="SFXSliderValue" class="setting-value"/>
+                    </ui:VisualElement>
+                    <ui:Slider low-value="0" high-value="1" value="1" fill="true" name="SFXSlider" class="volume-slider"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement class="setting-row-header">
+                        <ui:Label text="Music" class="setting-label"/>
+                        <ui:Label text="100" name="MusicSliderValue" class="setting-value"/>
+                    </ui:VisualElement>
+                    <ui:Slider low-value="0" high-value="1" value="1" fill="true" name="MusicSlider" class="volume-slider"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="setting-row">
+                    <ui:VisualElement class="setting-row-header">
+                        <ui:Label text="Ambiance" class="setting-label"/>
+                        <ui:Label text="100" name="AmbianceSliderValue" class="setting-value"/>
+                    </ui:VisualElement>
+                    <ui:Slider low-value="0" high-value="1" value="1" fill="true" name="AmbianceSlider" class="volume-slider"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 1;"/>
+            <ui:Button text="Replay tutorial" name="ReplayTutorialButton" class="reset-button replay-tutorial-button"/>
+            <ui:Button text="Reset progress" name="ResetProgressButton" class="reset-button"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="ResetConfirmOverlay" class="reset-overlay closed">
+        <ui:VisualElement class="reset-info-card">
+            <ui:Label text="Reset progress?" class="reset-info-card__title"/>
+            <ui:VisualElement class="reset-info-card__divider"/>
+            <ui:Label text="Your pet, coins and items will be lost. This can't be undone." class="reset-info-card__text"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="reset-buttons-card">
+            <ui:Button text="Cancel" name="CancelResetButton" class="reset-btn reset-btn--cancel"/>
+            <ui:Button text="Reset" name="ConfirmResetButton" class="reset-btn reset-btn--confirm"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

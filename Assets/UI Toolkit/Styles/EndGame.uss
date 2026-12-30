@@ -1,0 +1,291 @@
+
+.end-window {
+    height: 100%;
+    padding-top: 0;
+    padding-bottom: 0;
+    justify-content: flex-start;
+}
+
+.end-window-top {
+    width: 100%;
+    flex-grow: 0.8;
+    flex-basis: 0;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.character-space {
+    height: 35%;
+    flex-shrink: 0;
+}
+
+.end-window-bottom {
+    width: 100%;
+    flex-grow: 1.2;
+    flex-basis: 0;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.end-window .score-hero {
+    margin-bottom: 0;
+}
+
+.end-window .result-title {
+    margin-bottom: 40px;
+}
+
+/* Reward step (step 2 / level-up / step 2.5) of the shared end screen. */
+
+.reward-window {
+    width: 88%;
+    max-width: 900px;
+    padding: 40px 0;
+}
+
+.reward-title {
+    font-size: 72px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--color--text);
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.6);
+    white-space: normal;
+    margin-bottom: 40px;
+}
+
+/* PROGRESS BAR (plain VisualElements, fill width animated from code) */
+.reward-bar-block {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.reward-bar {
+    width: 100%;
+    height: 64px;
+    background-color: rgba(40, 47, 53, 0.85);
+    border-width: 4px;
+    border-color: #6FA8BF;
+    border-radius: 16px;
+    overflow: hidden;
+    justify-content: center;
+}
+
+.reward-bar-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0%;
+    background-color: #5B8FA3;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    transition-property: width;
+    transition-duration: 0.8s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.reward-bar-label {
+    margin-left: 20px;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.5);
+}
+
+.reward-bar-levels {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 16px;
+}
+
+.reward-bar-level {
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+}
+
+/* REWARD AMOUNT (icon + "+30 XP") */
+.reward-amount-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 30px 0 40px 0;
+}
+
+.reward-icon {
+    width: 130px;
+    height: 130px;
+    margin-right: 40px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.reward-amount {
+    font-size: 96px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+}
+
+/* LEVEL-UP INFO */
+.level-up-info {
+    align-items: center;
+    margin: 20px 0 40px 0;
+}
+
+.attribute-pill {
+    flex-direction: row;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--color--surface);
+    border-width: 3px;
+    border-color: #F2C94C;
+    border-radius: 12px;
+}
+
+.attribute-pill-icon {
+    width: 56px;
+    height: 56px;
+    margin-right: 28px;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: #F2C94C;
+}
+
+.attribute-pill-text {
+    font-size: 48px;
+    color: var(--color--text);
+}
+
+.reward-subtitle {
+    margin-top: 40px;
+    font-size: 34px;
+    color: #9AA3AD;
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+/* BUTTONS */
+.reward-buttons {
+    width: 100%;
+    align-items: center;
+}
+
+.reward-button {
+    width: 65%;
+    min-height: 110px;
+    margin: 0 0 24px 0;
+    border-width: 0;
+    border-radius: 16px;
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    -unity-text-align: middle-center;
+}
+
+.reward-button:active {
+    scale: 0.97;
+}
+
+.reward-button-green {
+    background-color: #3EA94F;
+    border-bottom-width: 8px;
+    border-color: #2E7D3A;
+}
+
+.reward-button-orange {
+    background-color: #F28A22;
+    border-bottom-width: 8px;
+    border-color: #C96A12;
+}
+
+.reward-button-dark {
+    background-color: var(--color--surface);
+}
+
+/* RESULT + LEADERBOARD BUTTONS: primary Continue/Rewards on top, secondary Play again below.
+   Scoped to the end screen so KarateChop's play again buttons keep their own look. */
+.result-buttons #ContinueButton,
+.leaderboard-buttons #LeaderboardContinueButton {
+    width: 100%;
+    min-height: 120px;
+    padding: 16px 24px;
+    margin: 0 0 20px 0;
+    background-color: var(--color--primary);
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+    font-size: 26px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    -unity-text-align: middle-center;
+}
+
+.result-buttons #ContinueButton:active,
+.leaderboard-buttons #LeaderboardContinueButton:active {
+    scale: 0.97;
+}
+
+.result-buttons #PlayAgainButton,
+.leaderboard-buttons #LeaderboardPlayAgainButton {
+    background-color: var(--color--secondary);
+    justify-content: center;
+    -unity-text-align: middle-center;
+}
+
+/* SPEND POINTS STEP: hosts TabLevel.uxml (brings its own TabLevel/StatBar styles). */
+.spend-points-window {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    flex-direction: column;
+    align-items: center;
+}
+
+.spend-points-host {
+    width: 100%;
+    flex-grow: 1;
+}
+
+/* Add XP / Reset are dev buttons for Main; not for players here. */
+.spend-points-host #debugLevelContainer {
+    display: none;
+}
+
+/* Same background as TabLevel's #levelStatsContainer, so the panel runs down to the screen edge. */
+.spend-points-footer {
+    width: 100%;
+    align-items: center;
+    padding-bottom: 40px;
+    background-color: var(--color--surface);
+}
+
+/* Plain text link: no background or border, white bold text. */
+.spend-points-back {
+    margin: 0;
+    padding: 16px 40px;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    font-size: 32px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    -unity-text-align: middle-center;
+}
+
+.spend-points-back:hover,
+.spend-points-back:active {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.spend-points-back:active {
+    opacity: 0.6;
+}
+
+/* RESULT DIFF ROW: compared with the previous attempt. Same size as .stat-row, colored by outcome. */
+.stat-row-better {
+    background-color: #3EA94F;
+}
+
+.stat-row-worse {
+    background-color: #C0443A;
+}

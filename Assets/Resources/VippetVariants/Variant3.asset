@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64518444e1ca4c541a5dde1faea64f11, type: 3}
+  m_Name: Variant3
+  m_EditorClassIdentifier: Assembly-CSharp::VippetVariant
+  id: vippet_variant_3
+  variantName: Volcadog
+  variantPrefab: {fileID: 7219456267336035679, guid: 2d457cb0cd082244e847af8422a9e172, type: 3}
+  eggPrefab: {fileID: 91710577573412909, guid: 3c2e285dc3c0e7948a074e837956e1f2, type: 3}

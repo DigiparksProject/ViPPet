@@ -1,0 +1,10 @@
+.icon {
+    width: 60%;
+    height: 60%;
+}
+
+.hidden {
+    display: flex;
+    opacity: 1;
+    visibility: hidden;
+}

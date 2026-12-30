@@ -1,0 +1,31 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TutorialOverlay.uss?fileID=7433441132597879392&amp;guid=7c1e4a2b9d3f4e5a8b6c0d1e2f3a4b5c&amp;type=3#TutorialOverlay"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TiltedBox.uss?fileID=7433441132597879392&amp;guid=e1154416ee094fcd97d9d90446c91ed5&amp;type=3#TiltedBox"/>
+    <!-- Driven by TutorialController. Blocker rects are positioned in code around the highlighted target. -->
+    <ui:VisualElement name="tutorialOverlay" picking-mode="Ignore">
+        <ui:VisualElement name="blockerTop" class="tutorialBlocker"/>
+        <ui:VisualElement name="blockerBottom" class="tutorialBlocker"/>
+        <ui:VisualElement name="blockerLeft" class="tutorialBlocker"/>
+        <ui:VisualElement name="blockerRight" class="tutorialBlocker"/>
+        <!-- Covers the target (undimmed) when it shouldn't be tapped. -->
+        <ui:VisualElement name="blockerHole"/>
+        <ui:VisualElement name="highlightRing" picking-mode="Ignore"/>
+        <!-- Full-width row so the bubble centers; top/bottom set in code. -->
+        <ui:VisualElement name="tutorialBubbleRow" picking-mode="Ignore">
+            <TiltedBox name="tutorialBubble" class="tilt-card tilt--light" tail="Bottom" tail-position="0.4" tail-width="44" tail-length="26" tail-tip-shift="24">
+                <ui:VisualElement name="tutorialBubbleHeader" picking-mode="Ignore">
+                    <ui:Label name="tutorialNameTag" text="Vippet" picking-mode="Ignore"/>
+                    <ui:VisualElement name="tutorialStepDots" picking-mode="Ignore"/>
+                </ui:VisualElement>
+                <ui:Label name="tutorialText" text="Hi!" picking-mode="Ignore"/>
+                <ui:VisualElement name="tutorialButtonRow">
+                    <ui:Button name="tutorialBackButton" text="&lt;u&gt;‹ Back&lt;/u&gt;" class="tutorialLinkButton"/>
+                    <ui:Button name="tutorialSkipButton" text="&lt;u&gt;Skip&lt;/u&gt;" class="tutorialLinkButton"/>
+                    <ui:VisualElement class="tutorialSpacer" picking-mode="Ignore"/>
+                    <ui:Button name="tutorialContinueButton" text="Continue ›"/>
+                </ui:VisualElement>
+            </TiltedBox>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

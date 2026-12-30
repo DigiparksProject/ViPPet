@@ -1,0 +1,32 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabStart.uss?fileID=7433441132597879392&amp;guid=1a2b3c4d5e6f7081920a1b2c3d4e5f60&amp;type=3#TabStart"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/RadialProgress.uss?fileID=7433441132597879392&amp;guid=4ad5e34b5491c4ed695086fa1548e02a&amp;type=3#RadialProgress"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/BottomTabButton.uss?fileID=7433441132597879392&amp;guid=fafdfb47fef0d5f419b788c17fc71556&amp;type=3#BottomTabButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TiltedBox.uss?fileID=7433441132597879392&amp;guid=e1154416ee094fcd97d9d90446c91ed5&amp;type=3#TiltedBox"/>
+    <ui:VisualElement name="tabStartRoot">
+        <!-- Collapsed needs view; tapping it (or the expanded panel) toggles .needsExpanded in code. -->
+        <ui:VisualElement name="needsDotsRow">
+            <ui:VisualElement name="hungryDot" class="needDot"><ui:Label class="needDotAlert" text="!"/></ui:VisualElement>
+            <ui:VisualElement name="happyDot" class="needDot"><ui:Label class="needDotAlert" text="!"/></ui:VisualElement>
+            <ui:VisualElement name="sleepDot" class="needDot"><ui:Label class="needDotAlert" text="!"/></ui:VisualElement>
+            <ui:VisualElement name="socialDot" class="needDot"><ui:Label class="needDotAlert" text="!"/></ui:VisualElement>
+            <ui:VisualElement name="hygieneDot" class="needDot"><ui:Label class="needDotAlert" text="!"/></ui:VisualElement>
+        </ui:VisualElement>
+        <TiltedBox name="needsStatsContainer" class="tilt-card tilt--light">
+            <RadialProgress name="hungryRadial" progress="0.22" color="#FF6B35"/>
+            <RadialProgress name="happyRadial" progress="0.40" color="#FFD700"/>
+            <RadialProgress name="sleepRadial" progress="0.70" color="#7B68EE"/>
+            <RadialProgress name="socialRadial" progress="0.55" color="#32CD32"/>
+            <RadialProgress name="hygieneRadial" progress="0.00" color="#FF69B4"/>
+        </TiltedBox>
+        <!-- Styled like a pet chat bubble from TabChat. The full-width row does the absolute
+             positioning so the bubble itself sizes to its wrapped text. Clickable is added in code. -->
+        <ui:VisualElement name="chatBubbleRow" picking-mode="Ignore">
+            <ui:VisualElement name="chatButton">
+                <ui:Label name="chatButtonText" text="Chat"/>
+                <ui:VisualElement class="chatButtonTail"/>
+            </ui:VisualElement>
+        </ui:VisualElement> 
+    </ui:VisualElement>
+</ui:UXML>

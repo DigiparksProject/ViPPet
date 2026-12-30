@@ -1,0 +1,55 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabHome.uss?fileID=7433441132597879392&amp;guid=0a4139417d941b54bba27cbd2c8a1069&amp;type=3#TabHome"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="profile-root">
+        <ui:VisualElement name="top-bar">
+            <ui:Label text="Home" name="tab-title"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="hero-section">
+            <ui:VisualElement name="xp-section">
+                <ui:VisualElement name="xp-wrapper">
+                    <ui:Label text="Rulle" name="username"/>
+                    <ui:VisualElement name="xp-bar-container">
+                        <ui:VisualElement name="xp-bar-fill" style="width: 70%;"/>
+                        <ui:Label text="350 / 500 XP" name="xp-label"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="level-badge-container">
+                    <ui:VisualElement name="level-badge-border" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/security.svg?fileID=7388822144124034973&amp;guid=17d77966445654a6daebed32bbf66ac7&amp;type=3#security&quot;);"/>
+                    <ui:VisualElement name="level-badge" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/security.svg?fileID=7388822144124034973&amp;guid=17d77966445654a6daebed32bbf66ac7&amp;type=3#security&quot;); background-size: 90% 90%;">
+                        <ui:Label text="Level"/>
+                        <ui:Label text="2"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:ScrollView name="content-scroll">
+            <ui:VisualElement name="streak-card">
+                <ui:VisualElement name="main-flame">
+                    <ui:Label text="🔥"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="flame-row">
+                    <ui:Label text="🔥"/>
+                    <ui:Label text="🔥"/>
+                    <ui:Label text="🔥"/>
+                    <ui:Label text="🔥"/>
+                    <ui:Label text="🔥"/>
+                    <ui:Label text="*"/>
+                    <ui:Label text="*"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="streak-box">
+                    <ui:Label text="STREAK" name="streak-title"/>
+                    <ui:Label text="5 dagar streak" name="streak-value"/>
+                </ui:VisualElement>
+                <ui:Label text="Snyggt" name="streak-subtitle"/>
+                <ui:VisualElement name="achievements-section">
+                    <ui:VisualElement name="achievement-header-row">
+                        <ui:VisualElement name="achievement-icon" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/trophy.svg?fileID=7388822144124034973&amp;guid=1b37c60a31fb14428adb47cd6275fa58&amp;type=3#trophy&quot;);"/>
+                        <ui:Label text="Achievements" name="achievement-header" parse-escape-sequences="false"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="achievement-grid"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

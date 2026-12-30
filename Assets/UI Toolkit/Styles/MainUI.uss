@@ -1,0 +1,119 @@
+#tabContainer {
+    flex-direction: column;
+    flex-grow: 1;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+/* Header floats on top of the tab content so its hex fly-out menu is clickable.
+   position:absolute must be on the <ui:Instance> wrapper (direct parent = full-panel
+   #mainRoot), not on #InventoryHeaderContainer. */
+#inventoryHeaderFloat {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+/* Give back the header's former in-flow footprint: 100px (#InventoryHeaderContainer
+   margin-top) + 128px (.menu .hexButton height). Only while the header is shown. */
+#tabContainer.header-visible {
+    padding-top: 228px;
+}
+
+#bottomNavWrapper {
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* Bottom nav only exists on the Start hub; sub-views hide it and show a
+   back button in the header instead. */
+#bottomNavWrapper.hidden {
+    display: none;
+}
+
+#bottomNav {
+    position: absolute;
+    bottom: 15;
+    left: 0;
+    width: 100%;
+    height: 125px;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-bottom: 40px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* Map tab (rightmost) sits slightly larger than its neighbours */
+#tabMap {
+    scale: 1.18;
+    transform-origin: 50% 100%;
+}
+
+/* Quest/Map tab is always primary, regardless of selection */
+#tabMap .tabBackground {
+    -unity-background-image-tint-color: var(--color--primary);
+}
+
+#tabMap .tabBackground.stroke {
+    -unity-background-image-tint-color: black;
+}
+
+#tabMap .newTextLabel {
+    color: var(--color--primary);
+}
+
+/* Map tab never plays the transient press-shrink */
+#tabMap .newBottomTab:active {
+    scale: 1;
+}
+
+.bottomTab {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    padding: 0;
+    transition-property: scale, opacity;
+    transition-duration: 0.15s;
+}
+
+.bottomTab:hover {
+    opacity: 0.8;
+}
+
+.bottomTab:active {
+    scale: 0.9;
+}
+
+.newIcon {
+    width: 72px;
+    height: 72px;
+    -unity-background-image-tint-color: rgb(204, 204, 204);
+    transition-property: -unity-background-image-tint-color;
+    transition-duration: 0.2s;
+}
+
+.textLabel {
+    font-size: 14px;
+    margin-top: 4px;
+    color: rgb(204, 204, 204);
+    transition-property: color;
+    transition-duration: 0.2s;
+}
+
+.bottomTab.selected .textLabel {
+    color: rgb(0, 0, 0);
+    -unity-font-style: bold;
+}
+
+.bottomTab.selected .newIcon {
+    -unity-background-image-tint-color: rgb(0, 0, 0);
+}

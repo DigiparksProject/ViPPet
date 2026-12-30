@@ -1,0 +1,12 @@
+.button {
+    width: auto;
+    height: 100px;
+    font-size: 36px;
+    min-width: 160px;
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+}
+
+.hidden {
+    visibility: hidden;
+}

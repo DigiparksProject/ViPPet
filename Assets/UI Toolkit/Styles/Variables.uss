@@ -1,0 +1,14 @@
+:root {
+    --color--primary: #F6641C;
+    --color--secondary: #384E58;
+    --color--danger: #E5483A;
+    --color--background: #363E46;
+    --color--background--white: #F2F2F2;
+    --color--background--bubble: rgba(255, 255, 255, 0.5);
+    --color--surface: #282F35;
+    --color--text: #F2F2F2;
+    --color--text--dark: #1A1A1A;
+    --color--info-header: #334F59;
+    --border--radius--small: 8px;
+    --border--radius--large: 24px;
+} 

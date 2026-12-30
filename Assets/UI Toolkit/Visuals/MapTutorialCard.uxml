@@ -1,0 +1,21 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/MapTutorialCard.uss?fileID=7433441132597879392&amp;guid=3b9e7d21c4a54f0e9a1d6c8b2e4f7a90&amp;type=3#MapTutorialCard"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TiltedBox.uss?fileID=7433441132597879392&amp;guid=e1154416ee094fcd97d9d90446c91ed5&amp;type=3#TiltedBox"/>
+    <!-- Driven by MapTutorialController. Non-modal hint card above the camera buttons, so the pet in the screen center stays visible. -->
+    <ui:VisualElement name="mapTutorialRoot" picking-mode="Ignore">
+        <TiltedBox name="mapTutorialCard" class="tilt-card tilt--light" tail="Bottom" tail-position="0.5" tail-width="44" tail-length="26" tail-tip-shift="24">
+            <ui:VisualElement name="mapTutorialHeader" picking-mode="Ignore">
+                <ui:Label name="mapTutorialNameTag" text="Vippet" picking-mode="Ignore"/>
+                <ui:VisualElement name="mapTutorialStepDots" picking-mode="Ignore"/>
+            </ui:VisualElement>
+            <ui:Label name="mapTutorialText" text="Hi!" picking-mode="Ignore"/>
+            <ui:VisualElement name="mapTutorialButtonRow">
+                <ui:Button name="mapTutorialBackButton" text="‹ Back" class="mapTutorialLinkButton"/>
+                <ui:Button name="mapTutorialSkipButton" text="Skip" class="mapTutorialLinkButton"/>
+                <ui:VisualElement class="mapTutorialSpacer" picking-mode="Ignore"/>
+                <ui:Button name="mapTutorialContinueButton" text="Continue ›"/>
+            </ui:VisualElement>
+        </TiltedBox>
+    </ui:VisualElement>
+</ui:UXML>

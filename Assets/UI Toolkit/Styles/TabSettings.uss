@@ -1,0 +1,309 @@
+#settings-root {
+    flex-grow: 1;
+    flex-direction: column;
+    align-items: stretch;
+
+    margin-top: 8%;
+}
+
+/* Header: same look as TabLevel / TabShop */
+#TopContainer {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 5%;
+    margin-bottom: 5%;
+}
+
+#settings-icon-box {
+    width: 160px;
+    height: 160px;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color--surface);
+    border-radius: 20px;
+}
+
+#SettingsIcon {
+    width: 80%;
+    height: 80%;
+}
+
+#tab-title {
+    padding-left: 40px;
+
+    font-size: 60px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+}
+
+/* Bottom panel, fills roughly the lower half of the screen */
+#settings-panel {
+    flex-direction: column;
+    flex-shrink: 0;
+    min-height: 50%;
+    padding: 8% 6% 40px 6%;
+
+    background-color: var(--color--surface);
+    border-top-width: 3px;
+    border-top-color: rgb(70, 108, 120);
+}
+
+/* Absolute inside the panel so the tab draws over the panel's top border and looks connected */
+#settings-tabs-row {
+    position: absolute;
+    bottom: 100%;
+    left: 5%;
+    right: 5%;
+    margin-bottom: -3px;
+
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+#sound-tab {
+    padding: 22px 44px;
+
+    background-color: var(--color--surface);
+    border-color: rgb(70, 108, 120);
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 0;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+#sound-tab-label {
+    padding: 0;
+    margin: 0;
+
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+}
+
+/* One row per setting: label + value badge, slider underneath */
+.setting-row {
+    margin-bottom: 56px;
+}
+
+.setting-row-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.setting-label {
+    padding: 0;
+    margin: 0;
+
+    font-size: 36px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+}
+
+.setting-value {
+    min-width: 96px;
+    padding: 8px 18px;
+    margin: 0;
+
+    font-size: 28px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--color--text);
+    background-color: var(--color--background);
+    border-radius: var(--border--radius--small);
+}
+
+/* Slider */
+.volume-slider {
+    height: 64px;
+    margin: 0;
+}
+
+.volume-slider > .unity-label {
+    display: none;
+}
+
+.volume-slider .unity-base-slider__drag-container {
+    height: 64px;
+}
+
+.volume-slider .unity-base-slider__tracker {
+    height: 20px;
+    margin-top: -10px;
+
+    background-color: var(--color--background);
+    border-width: 0;
+    border-radius: 10px;
+}
+
+.volume-slider .unity-base-slider__fill {
+    background-color: var(--color--primary);
+    border-radius: 10px;
+}
+
+.volume-slider .unity-base-slider__dragger {
+    width: 56px;
+    height: 56px;
+    margin-top: -28px;
+
+    background-color: var(--color--background--white);
+    border-width: 4px;
+    border-color: var(--color--primary);
+    border-radius: 28px;
+}
+
+.volume-slider .unity-base-slider__dragger-border {
+    display: none;
+}
+
+/* Sound on/off toggle */
+.sound-row {
+    margin-bottom: 56px;
+}
+
+.sound-toggle {
+    flex-direction: row;
+}
+
+.sound-toggle-btn {
+    width: 120px;
+    height: 72px;
+    margin: 0 0 0 16px;
+
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    background-color: rgb(95, 110, 128);
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+}
+
+.sound-toggle-btn--on {
+    background-color: var(--color--primary);
+}
+
+.sound-toggle-btn--off {
+    background-color: var(--color--danger);
+}
+
+/* Greys out the sliders when sound is off */
+#SlidersContainer:disabled {
+    opacity: 0.4;
+}
+
+/* Reset progress button at the bottom of the panel */
+.reset-button {
+    height: 80px;
+    margin: 0;
+
+    font-size: 28px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    background-color: var(--color--danger);
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+}
+
+/* Same shape as the reset button, but not red: replaying is harmless. */
+.replay-tutorial-button {
+    margin-bottom: 20px;
+    background-color: var(--color--secondary);
+}
+
+/* Reset confirm popup, styled like ShopPurchaseOverlay */
+.closed {
+    display: none;
+}
+
+.reset-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    justify-content: center;
+    padding-left: 8%;
+    padding-right: 8%;
+
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.reset-info-card {
+    padding: 40px;
+
+    background-color: var(--color--background--white);
+    border-width: 3px;
+    border-color: rgb(151, 168, 184);
+    border-radius: var(--border--radius--large);
+}
+
+.reset-info-card__title {
+    padding: 0;
+    margin: 0;
+
+    font-size: 48px;
+    -unity-font-style: bold;
+    color: var(--color--text--dark);
+}
+
+.reset-info-card__divider {
+    height: 2px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+    background-color: rgb(151, 168, 184);
+}
+
+.reset-info-card__text {
+    padding: 0;
+    margin: 0;
+
+    font-size: 26px;
+    white-space: normal;
+    color: var(--color--text--dark);
+}
+
+.reset-buttons-card {
+    flex-direction: row;
+    margin-top: 40px;
+    padding: 40px;
+
+    background-color: var(--color--surface);
+    border-width: 3px;
+    border-color: rgb(70, 108, 120);
+    border-radius: var(--border--radius--large);
+}
+
+.reset-btn {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 72px;
+    margin: 0;
+
+    font-size: 30px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    color: var(--color--text);
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+}
+
+.reset-btn--cancel {
+    margin-right: 28px;
+
+    background-color: rgb(95, 110, 128);
+    border-width: 2px;
+    border-color: rgb(151, 168, 184);
+}
+
+.reset-btn--confirm {
+    background-color: var(--color--danger);
+}

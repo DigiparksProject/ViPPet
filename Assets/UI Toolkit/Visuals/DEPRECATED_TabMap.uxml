@@ -1,0 +1,14 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabMap.uss?fileID=7433441132597879392&amp;guid=7f2cb37f72b363943874757f3abf864d&amp;type=3#TabMap"/>
+    <ui:VisualElement name="panelMap" style="height: 100%; width: 100%; background-color: rgba(230, 175, 76, 0.6); align-items: center;">
+        <ui:Label text="Map Panel" style="font-size: 36px; color: white;"/>
+
+        <ui:Button name="clickBtn" text="TAP TO SYNC" style="height: 80px; width: 300px; margin-top: 20px; font-size: 30px;" />
+        <ui:Label name="firestoreCount" text="Firebase Clicks: -" style="font-size: 42px; color: #FFD700; -unity-font-style: bold;" />
+
+        <ui:Label name="stepsCounter" text="Steps: -" style="font-size: 52px; color: white;" />
+        
+        <ui:Label name="gpsLatitude" text="Lat: -" style="font-size: 52px; color: white;" />
+        <ui:Label name="gpsLongitude" text="Lon: -" style="font-size: 52px; color: white;" />
+    </ui:VisualElement>
+</ui:UXML>

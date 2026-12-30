@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b460ca3da33cf0c4dbc258d232a16d61
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - uiDocument: {instanceID: 0}
+  - cameraMain: {instanceID: 0}
+  - cameraTest: {instanceID: 0}
+  - tabHomeAsset: {instanceID: 0}
+  - tabAnimalAsset: {instanceID: 0}
+  - tabMapAsset: {instanceID: 0}
+  - tabInventoryAsset: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

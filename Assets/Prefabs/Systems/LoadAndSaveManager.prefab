@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7888325608865297881
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2228054100646690911}
+  - component: {fileID: 8288583869980930585}
+  - component: {fileID: 3354509144596940093}
+  m_Layer: 0
+  m_Name: LoadAndSaveManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2228054100646690911
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7888325608865297881}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8288583869980930585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7888325608865297881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a388820e7a36448f5914146a406b0951, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  vippetNeeds: {fileID: 11400000, guid: 1df0be6465738f742bcb522d29ef4870, type: 2}
+  vippetLvl: {fileID: 11400000, guid: c422b608e238f469a9c0cdcffeb3e20f, type: 2}
+  streakSystem: {fileID: 11400000, guid: 672715474d32e4b27be2473e97cb09a5, type: 2}
+  achievementSystem: {fileID: 11400000, guid: 54b2879a015fb46f3ad79b9f99ee79e3, type: 2}
+  historySystem: {fileID: 11400000, guid: 06d3e14879f48a24baaffe557dcee0c8, type: 2}
+  vippetName: 
+  vippetVariantID: 
+--- !u!114 &3354509144596940093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7888325608865297881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c5dc7969a3947e488aed0b7250eb443, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  inventorySystem: {fileID: 7314120265129198367, guid: f45c5c4c83973114d943a022773beb9a, type: 3}

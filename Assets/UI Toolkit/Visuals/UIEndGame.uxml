@@ -1,0 +1,124 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/UIRunner.uss?fileID=7433441132597879392&amp;guid=741af8660f96f4c38ad21547572ef9bf&amp;type=3#UIRunner"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="../../UI Toolkit/Styles/EndGame.uss"/>
+    <ui:VisualElement name="EndOverlay" class="start-overlay end-overlay-tint" style="display: none;">
+        <ui:VisualElement name="resultWindow" class="dialog end-window">
+            <ui:VisualElement class="end-window-top">
+                <ui:VisualElement name="ScoreHero" class="score-hero">
+                    <ui:Label name="GameOverScoreLabel" text="XXX" class="score-hero-value"/>
+                    <ui:Label name="ScoreUnitLabel" text="Points" class="score-hero-unit"/>
+                </ui:VisualElement>
+                <ui:Label name="GameOverLabel" text="Well played!" class="result-title"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="character-space" picking-mode="Ignore"/>
+            <ui:VisualElement class="end-window-bottom">
+            <ui:VisualElement name="ResultStatRow" class="stat-row" style="display: none;">
+                <ui:Label text="Previous attempt" class="stat-row-label"/>
+                <ui:VisualElement class="stat-row-value-container">
+                    <ui:Label name="ResultStatValue" text="XXX" class="stat-row-value"/>
+                    <ui:Label name="ResultStatUnit" text="Points" class="stat-row-unit"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="ResultDiffRow" class="stat-row" style="display: none;">
+                <ui:Label name="ResultDiffLabel" text="More points" class="stat-row-label"/>
+                <ui:VisualElement class="stat-row-value-container">
+                    <ui:Label name="ResultDiffValue" text="+0" class="stat-row-value"/>
+                    <ui:Label name="ResultDiffUnit" text="Points" class="stat-row-unit"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="result-buttons">
+                <ui:Button name="ContinueButton" text="Continue"/>
+                <ui:Button name="PlayAgainButton" text="Play again!"/>
+            </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="LeaderBoardWindow" class="dialog">
+            <ui:Label name="LeaderBoardLabel" text="Results" class="leaderboard-title"/>
+            <ui:VisualElement name="Top3Container" class="leaderboard-list">
+                <ui:VisualElement name="Top1Row" class="leaderboard-row">
+                    <ui:Label text="1" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top1Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top1Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Points" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Top2Row" class="leaderboard-row">
+                    <ui:Label text="2" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top2Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top2Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Points" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Top3Row" class="leaderboard-row">
+                    <ui:Label text="3" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top3Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top3Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Points" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="YourRankRow" class="leaderboard-row leaderboard-row-you" style="display: none;">
+                    <ui:Label name="YourRank" text="--" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label text="You" class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="YourScore" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Points" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="leaderboard-buttons">
+                <ui:Button name="LeaderboardContinueButton" text="Continue"/>
+                <ui:Button name="LeaderboardPlayAgainButton" text="Play again!"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="RewardWindow" class="dialog reward-window end-window" style="display: none;">
+            <ui:VisualElement class="end-window-top">
+                <ui:Label name="RewardTitle" text="Training complete!" class="reward-title"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="character-space" picking-mode="Ignore"/>
+            <ui:VisualElement class="end-window-bottom">
+            <ui:VisualElement name="RewardBarBlock" class="reward-bar-block">
+                <ui:VisualElement class="reward-bar">
+                    <ui:VisualElement name="RewardBarFill" class="reward-bar-fill"/>
+                    <ui:Label name="RewardBarLabel" text="48/100 xp" class="reward-bar-label"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="reward-bar-levels">
+                    <ui:Label name="RewardBarLeftLabel" text="Level 2" class="reward-bar-level"/>
+                    <ui:Label name="RewardBarRightLabel" text="Level 3" class="reward-bar-level"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="RewardAmountRow" class="reward-amount-row">
+                <ui:VisualElement name="RewardIcon" class="reward-icon"/>
+                <ui:Label name="RewardAmountLabel" text="+30 XP" class="reward-amount"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="LevelUpInfo" class="level-up-info" style="display: none;">
+                <ui:VisualElement class="attribute-pill">
+                    <ui:VisualElement name="AttributePillIcon" class="attribute-pill-icon"/>
+                    <ui:Label name="AttributePointsLabel" text="+1 Attribute Point" class="attribute-pill-text"/>
+                </ui:VisualElement>
+                <ui:Label text="Use them to develop your ViPPet." class="reward-subtitle"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="reward-buttons">
+                <ui:Button name="CollectButton" text="Collect XP" class="reward-button reward-button-green"/>
+                <ui:Button name="SpendPointsButton" text="Spend points" class="reward-button reward-button-orange"/>
+                <ui:Button name="LaterButton" text="Later" class="reward-button reward-button-dark"/>
+                <ui:Button name="BackToMapButton" text="Back to map" class="reward-button reward-button-orange"/>
+                <ui:Button name="BackToHomeButton" text="Back to home" class="reward-button reward-button-dark"/>
+            </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="SpendPointsWindow" class="spend-points-window" style="display: none;">
+            <ui:VisualElement name="SpendPointsHost" class="spend-points-host"/>
+            <ui:VisualElement class="spend-points-footer">
+                <ui:Button name="SpendPointsDoneButton" text="Back" class="spend-points-back"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

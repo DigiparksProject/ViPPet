@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Eq_Neck_Punk_Necklace
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 1
+  IsConsumable: 0
+  id: 107
+  displayName: Choker Necklace
+  type: 0
+  icon: {fileID: 7388822144124034973, guid: 2dfa1d2af94483245845ed66146e9706, type: 3}
+  description: A rocking necklace.
+  pinnableToHomescreen: 0
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 0}
+  effects: []
+  equipmentSlotUsed: 3
+  equipableModelPrefab: {fileID: 3876801898699889852, guid: 9708d0a7f79306446a020edf9d1ffbf6, type: 3}

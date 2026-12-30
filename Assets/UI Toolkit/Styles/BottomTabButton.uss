@@ -1,0 +1,62 @@
+.newBottomTab {
+    width: 100px;
+
+    background-color: transparent;
+
+    flex-direction: column;   /* important */
+    align-items: center;
+    justify-content: flex-start;
+
+    border-width: 0;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 18px;
+
+    transition-property: scale;
+    transition-duration: 0.1s;
+    transform-origin: 50% 100%;
+}
+
+/* Transient press feedback - shrinks while held, springs back on release */
+.newBottomTab:active {
+    scale: 0.88;
+}
+
+.hexContainer {
+    width: 128px;
+    height: 128px;
+    position: relative;
+
+    align-items: center;
+    justify-content: center;
+}
+
+/* Shared SVG background */
+.tabBackground {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -unity-background-image-tint-color: var(--color--secondary);
+}
+
+.tabBackground.stroke {
+    -unity-background-image-tint-color: black;
+    scale: 1.06;
+    translate: 0px 2px;
+}
+
+/* Icon */
+.tabIcon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 2px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Text */
+.newTextLabel {
+    -unity-font-style: bold;
+    font-size: 24px;
+    margin-top: 8px;
+    color: var(--color--text--dark);
+}

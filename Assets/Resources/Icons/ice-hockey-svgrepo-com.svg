@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+	 viewBox="0 0 498.4 498.4" xml:space="preserve">
+<polygon style="fill:#EF8A11;" points="424.8,0 424.8,334.4 148,314.4 177.6,440 464.8,440 464.8,383.2 464.8,337.6 464.8,0 "/>
+<polygon style="fill:#CC6D05;" points="448.8,8 448.8,342.4 200,358.4 177.6,440 464.8,440 464.8,383.2 464.8,337.6 464.8,0 "/>
+<path style="fill:#303535;" d="M33.6,420.8V472l0,0c3.2,16,55.2,26.4,120,26.4s108.8-10.4,112-26.4h-0.8v-48L33.6,420.8z"/>
+<path style="fill:#1A1E1E;" d="M153.6,498.4c64,0,116-10.4,118.4-26.4l0,0v-52l-231.2-4"/>
+<path style="fill:#727575;" d="M272,420c0,15.2-52,28-118.4,28s-120-12.8-120-28s53.6-28,120-28S272,404.8,272,420z"/>
+<path style="fill:#505454;" d="M153.6,392C220,392,272,404.8,272,420s-52,28-118.4,28"/>
+<ellipse style="fill:#727575;" cx="153.6" cy="416.8" rx="68.8" ry="16"/>
+<path style="fill:#505454;" d="M153.6,432.8c-37.6,0-68.8-7.2-68.8-16s30.4-16,68.8-16"/>
+<g>
+	<rect x="424.8" y="120" style="fill:#994C00;" width="32" height="8"/>
+	<rect x="424.8" y="152" style="fill:#994C00;" width="32" height="8"/>
+	<rect x="424.8" y="184" style="fill:#994C00;" width="32" height="8"/>
+	<path style="fill:#994C00;" d="M426.4,368c-9.6-6.4-22.4-5.6-31.2,3.2c-8,8.8-9.6,21.6-3.2,31.2L426.4,368z"/>
+	<path style="fill:#994C00;" d="M433.6,375.2L400,408.8c9.6,6.4,22.4,5.6,31.2-3.2C439.2,397.6,440,384.8,433.6,375.2z"/>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Con_Chocolate
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 0
+  IsConsumable: 1
+  id: 1003
+  displayName: Chocolate
+  type: 1
+  icon: {fileID: 7388822144124034973, guid: f5b8d462215a39f4a97ab4ae10d54d99, type: 3}
+  description: A whole block of sweet chocolate. Not very nutricious.
+  pinnableToHomescreen: 1
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 8554955176961518153, guid: 5888830d7474aac4a80e500a78312cf2, type: 3}
+  effects:
+  - affectedNeed: 4
+    amount: -20
+  - affectedNeed: 0
+    amount: 20
+  equipmentSlotUsed: 0
+  equipableModelPrefab: {fileID: 0}

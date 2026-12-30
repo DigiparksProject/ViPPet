@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f85251850ce613439126dc79c261b64, type: 3}
+  m_Name: DefaultShopInventory
+  m_EditorClassIdentifier: Assembly-CSharp::ShopInventory
+  shopEntries:
+  - item: {fileID: 11400000, guid: 444351346d790e447923f9f084317d63, type: 2}
+    cost: 10
+  - item: {fileID: 11400000, guid: 9f2e60734dde502428acfb6c2a5c8180, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: f019031625a6eda41bb76e06fe712c8a, type: 2}
+    cost: 50
+  - item: {fileID: 11400000, guid: 04b7211e967e7ba408c59ec7a90d12b7, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 3026d1574d8cacc429551fb7c2afabe9, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 8540b6489e9544d46b3afd6e1394c212, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 7c1676aad6a99a148a92ee343735433f, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: b1d22b0543c475c47a4db7849afa9f12, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 526d8ea6a6630244e9c74eda1ad03933, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: c798954df14c1b24196f897277ea5644, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 586704c5492ab9f4d9c7d8b8c73cdb77, type: 2}
+    cost: 5
+  - item: {fileID: 11400000, guid: 7a182c58da1b1084288cab0f52e102e1, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: 5da7426657894574b9455969cff377a8, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: 0497e938c77fbf540bb3c44176d6b581, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: 8a93fd7f49463c94b8dc51139159541d, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: f6f93478197c3634b84f86819db88fcd, type: 2}
+    cost: 20
+  - item: {fileID: 11400000, guid: 021ff2ad75aeef84996c87bded2e3063, type: 2}
+    cost: 20

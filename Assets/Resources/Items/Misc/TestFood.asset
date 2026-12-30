@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: TestFood
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 0
+  IsConsumable: 1
+  id: 2
+  displayName: 
+  type: 1
+  icon: {fileID: 7388822144124034973, guid: 8cfd4b97c6dac4d0293a7ff885e97083, type: 3}
+  description: En enkel beskrivning
+  pinnableToHomescreen: 1
+  isPinned: 1
+  amount: 1
+  modelPrefab: {fileID: 1692462536994576288, guid: 20052325945de97448d26d31a0fde77f, type: 3}
+  effects: []
+  equipmentSlotUsed: 0
+  equipableModelPrefab: {fileID: 0}

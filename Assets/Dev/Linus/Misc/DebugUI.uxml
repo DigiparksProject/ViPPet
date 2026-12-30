@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="InventoryHeader" src="project://database/Assets/Dev/Linus/InventoryHeader.uxml?fileID=9197481963319205126&amp;guid=77289f4c81509cd49a8c9c757db9de2b&amp;type=3#InventoryHeader"/>
+    <ui:Template name="TabInventory" src="project://database/Assets/Dev/Linus/TabInventory.uxml?fileID=9197481963319205126&amp;guid=92becc198ab17384183e719a75bb6c96&amp;type=3#TabInventory"/>
+    <ui:VisualElement name="MainContainer" style="flex-grow: 1;">
+        <ui:Instance template="InventoryHeader" style="flex-grow: 1;"/>
+        <ui:VisualElement style="flex-grow: 1; height: 800px;"/>
+        <ui:Instance template="TabInventory" style="flex-grow: 1;"/>
+    </ui:VisualElement>
+</ui:UXML>

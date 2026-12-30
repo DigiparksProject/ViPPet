@@ -1,0 +1,78 @@
+/*
+ * Shared looks for TiltedBox (Scripts/UI Scripts/TiltedBox.cs).
+ *
+ * Combine one SHAPE class with one THEME class, e.g. class="tilt-card tilt--dark".
+ * Any value can still be overridden on a single box in UI Builder (its attributes
+ * win over these classes).
+ *
+ * Corner offsets are unitless px, measured OUTWARD from each corner:
+ * positive pushes the corner out, negative pulls it in.
+ * By default (--tilt-contain: 1) the shape is pulled in to stay inside the box's own
+ * layout rect, so it never pokes off screen; the slant eats into the box instead, so
+ * give content side padding of about the slant + 16px. --tilt-contain: 0 = old overhang.
+ * Per-corner radius: --tilt-radius-tl / -tr / -br / -bl (-1 = use --tilt-radius).
+ * Don't give a TiltedBox background-color / border / border-radius: it draws its own.
+ */
+
+/* ---------- Shapes ---------- */
+
+/* Big card / popup: parallelogram. Top and bottom edges stay level; the left and
+   right sides slant like "/" (top edge shifted right, bottom edge shifted left).
+   Only outward offsets, so the content rect stays fully inside the shape. */
+.tilt-card {
+    --tilt-tl-x: 0;  --tilt-tl-y: 0;
+    --tilt-tr-x: 48; --tilt-tr-y: 0;
+    --tilt-br-x: 0;  --tilt-br-y: 0;
+    --tilt-bl-x: 48; --tilt-bl-y: 0;
+    --tilt-radius: 12;
+}
+
+/* Mirrored parallelogram: sides slant like "\" (for neighbours / alternating). */
+.tilt-card-alt {
+    --tilt-tl-x: 48; --tilt-tl-y: 0;
+    --tilt-tr-x: 0;  --tilt-tr-y: 0;
+    --tilt-br-x: 48; --tilt-br-y: 0;
+    --tilt-bl-x: 0;  --tilt-bl-y: 0;
+    --tilt-radius: 12;
+}
+
+/* Thin rows (leaderboard, stats): same "/" slant, smaller so short boxes don't look squashed. */
+.tilt-row {
+    --tilt-tl-x: 0;  --tilt-tl-y: 0;
+    --tilt-tr-x: 24; --tilt-tr-y: 0;
+    --tilt-br-x: 0;  --tilt-br-y: 0;
+    --tilt-bl-x: 24; --tilt-bl-y: 0;
+    --tilt-radius: 6;
+}
+
+/* ---------- Themes ---------- */
+
+.tilt--dark {
+    --tilt-fill: var(--color--surface);
+    --tilt-border-color: rgba(120, 200, 255, 0.6);
+    --tilt-border-width: 3;
+    --tilt-shadow-color: rgba(0, 0, 0, 0.35);
+    --tilt-shadow-x: 0;
+    --tilt-shadow-y: 6;
+    --tilt-shadow-softness: 8;
+}
+
+.tilt--light {
+    --tilt-fill: var(--color--background--white);
+    --tilt-border-color: rgba(120, 200, 255, 0.8);
+    --tilt-border-width: 3;
+    --tilt-shadow-color: rgba(0, 0, 0, 0.25);
+    --tilt-shadow-x: 0;
+    --tilt-shadow-y: 6;
+    --tilt-shadow-softness: 8;
+}
+
+.tilt--accent {
+    --tilt-fill: var(--color--primary);
+    --tilt-border-color: rgba(255, 255, 255, 0.35);
+    --tilt-border-width: 3;
+    --tilt-shadow-color: rgba(0, 0, 0, 0.3);
+    --tilt-shadow-x: 0;
+    --tilt-shadow-y: 4;
+    --tilt-shadow-softness: 6;
+}

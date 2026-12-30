@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Eq_Face_Punk_Sunglasses
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 1
+  IsConsumable: 0
+  id: 101
+  displayName: Sunglasses
+  type: 0
+  icon: {fileID: 7388822144124034973, guid: 62505500d854c7d48ae0977375a92811, type: 3}
+  description: A rocking pair of sun glasses.
+  pinnableToHomescreen: 0
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 0}
+  effects: []
+  equipmentSlotUsed: 2
+  equipableModelPrefab: {fileID: 2814040423997072933, guid: b5bf7ba39856205429db93d8d0558c72, type: 3}

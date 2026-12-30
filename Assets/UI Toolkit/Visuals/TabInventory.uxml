@@ -1,0 +1,98 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="InventorySlot" src="project://database/Assets/UI%20Toolkit/Visuals/InventorySlot.uxml?fileID=9197481963319205126&amp;guid=14dfd4d477988bd44aadda9faf8b6488&amp;type=3#InventorySlot"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabInventory.uss?fileID=7433441132597879392&amp;guid=7188b61f53f153043800187df15ac2c6&amp;type=3#TabInventory"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CategoryMenuWithTabs.uss?fileID=7433441132597879392&amp;guid=7678c63b18f6d81478193bf75e457531&amp;type=3#CategoryMenuWithTabs"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ShopAndCloset.uss?fileID=7433441132597879392&amp;guid=54978053165e434a9177592fb9a0e270&amp;type=3#ShopAndCloset"/>
+    <ui:VisualElement class="inventory-screen">
+        <ui:VisualElement name="ClosetBadge" class="shop-badge closed" picking-mode="Ignore">
+            <ui:VisualElement class="shop-badge-frame" picking-mode="Ignore">
+                <ui:Image class="shop-badge-icon" source="project://database/Assets/Resources/Icons/Wardrobe.svg?fileID=7388822144124034973&amp;guid=ab4f9aa720c765a47ac98414a4f92f9e&amp;type=3#Wardrobe" picking-mode="Ignore"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="shop-badge-title" picking-mode="Ignore">
+                <ui:Label text="CLOSET" name="ClosetTitle" class="shop-title-text" picking-mode="Ignore"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="TopContainer" style="flex-grow: 0; flex-direction: row; align-items: center; padding-left: 5%; margin-bottom: 5%;">
+            <ui:VisualElement style="background-color: rgb(39, 47, 53); align-items: center; justify-content: center; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+                <ui:Image name="InventoryIcon" style="background-image: resource(&quot;Icons/Wardrobe&quot;); aspect-ratio: 1; height: 100px; margin-top: 5px; margin-right: 5px; margin-bottom: 5px; margin-left: 5px;"/>
+            </ui:VisualElement>
+            <ui:Label text="Bag" name="InventoryHeader" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 60px; -unity-text-outline-width: 3px; -unity-text-outline-color: rgb(0, 0, 0); padding-left: 40px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="BodyContainer" style="margin-left: 8%; margin-right: 8%; flex-direction: row; flex-grow: 1;">
+            <ui:VisualElement name="ItemInfoContainer" style="flex-grow: 1; width: 60%; margin-right: 40px; background-color: rgb(217, 217, 217); border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px; overflow: hidden; border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px; border-top-color: rgb(151, 168, 184); border-right-color: rgb(151, 168, 184); border-bottom-color: rgb(151, 168, 184); border-left-color: rgb(151, 168, 184);">
+                <ui:VisualElement name="InfoContainerTopBar" class="inventory-info-header" style="padding-left: 6%; padding-right: 6%; padding-top: 4%; padding-bottom: 4%;">
+                    <ui:Label text="Skateboard" name="ItemName" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 40px; white-space: normal;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="ItemInfoBody" style="flex-grow: 1; padding: 6%; justify-content: flex-start;">
+                    <ui:VisualElement name="ItemInfoPillsRow" style="flex-direction: row;">
+                        <ui:Label text="Owned: 0" name="OwnedText" style="align-self: flex-start; background-color: rgb(40, 47, 53); color: rgb(242, 242, 242); font-size: 20px; -unity-font-style: bold; padding: 8px 18px; border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px; margin-right: 12px;"/>
+                        <ui:Label text="Equipped" name="EquippedText" class="hidden" style="align-self: flex-start; background-color: rgb(40, 47, 53); color: rgb(242, 242, 242); font-size: 20px; -unity-font-style: bold; padding: 8px 18px; border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px;"/>
+                    </ui:VisualElement>
+                    <ui:Label text="Bli snabbare och bättre på din steez och karisma" name="ItemDescptionLabel" style="color: rgb(60, 60, 60); font-size: 24px; white-space: normal; margin-top: 20px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 4;"/>
+        <ui:VisualElement name="InventoryPanel" class="inventory-panel">
+            <ui:VisualElement name="TabCategoriesContaier" style="height: 25%; flex-direction: row; margin-right: 10%; margin-left: 10%; align-items: flex-end; margin-bottom: -10px;">
+                <ui:Button name="FirstTabButton" class="tab">
+                    <ui:Image source="project://database/Assets/Resources/Icons/shirt-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=78294fcd120accb40acca5cd41e3fd0c&amp;type=3#shirt-svgrepo-com" name="FirstTabIcon"/>
+                    <ui:Label text="Equipables" name="FirstTabLabel" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 16px;"/>
+                </ui:Button>
+                <ui:Button text="&#10;" name="SecondTabButton" class="tab tab-selected">
+                    <ui:Image source="project://database/Assets/Art/Placeholder%20Assets/Icons/apple.svg?fileID=7388822144124034973&amp;guid=00391201b3c054453a92c90a04bf404e&amp;type=3#apple" name="SecondTabIcon" style="width: 80%; height: 80%;"/>
+                    <ui:Label text="Consumables" name="SecondTabLabel" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 16px;"/>
+                </ui:Button>
+                <ui:Button text="&#10;" name="ThirdTabButton" class="tab">
+                    <ui:Image source="project://database/Assets/Resources/Icons/ice-hockey-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=3817a6f460ef5304ab1b5f3800379318&amp;type=3#ice-hockey-svgrepo-com" name="ThirdTabIcon"/>
+                    <ui:Label text="Empty" name="ThirdTabLabel" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 16px;"/>
+                </ui:Button>
+                <ui:Button text="&#10;" name="FourthTabButton" class="tab">
+                    <ui:Image source="project://database/Assets/Resources/Icons/white_hexagon-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=c13383a8d1386ab4399ee25ebcfadd39&amp;type=3#white_hexagon-svgrepo-com" name="FourthTabIcon" tint-color="rgb(246, 100, 28)"/>
+                    <ui:Label text="Favoriter" name="ForuthTabLabel" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 16px;"/>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="ScrollViewsContainer" class="inventory-lists">
+                <ui:VisualElement name="ClosetCategoryBanner" class="shop-category-title closed" picking-mode="Ignore">
+                    <ui:VisualElement picking-mode="Ignore">
+                        <ui:Label text="EQUIPABLES" name="ClosetCategoryTitle" class="shop-title-text" picking-mode="Ignore"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="ClosetEmptyState" class="closet-empty-state closed">
+                    <ui:Label name="ClosetEmptyMessage" text="Ops!&#10;You got no items" class="closet-empty-message" picking-mode="Ignore"/>
+                    <ui:Image class="wardrobe-shop-icon" source="project://database/Assets/Resources/Icons/shop-icon.svg?fileID=7388822144124034973&amp;guid=01f99f21763d12344993006929ab26e5&amp;type=3#shop-icon" picking-mode="Ignore"/>
+                    <ui:Button text="Go to Shop" name="WardrobeShopButton" class="wardrobe-shop-button"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="InfoTextContainer" class="hidden" style="color: rgb(255, 255, 255); font-size: 20px; flex-direction: row; height: 12%; justify-content: space-between;">
+                    <ui:VisualElement style="flex-direction: row;">
+                        <ui:Label text="Press" name="" style="-unity-text-align: middle-left;"/>
+                        <ui:Image source="project://database/Assets/Resources/Icons/white_hexagon-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=c13383a8d1386ab4399ee25ebcfadd39&amp;type=3#white_hexagon-svgrepo-com" style="aspect-ratio: 1; height: 50%; align-self: center;"/>
+                        <ui:Label text="to add to item slot." style="-unity-text-align: middle-left;"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement style="flex-direction: row;">
+                        <ui:Label text="0" name="PinnedItemsCounterText" style="-unity-text-align: middle-left; font-size: 34px;"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="InventoryRow" style="flex-grow: 0; flex-direction: row;">
+                    <ui:ScrollView mode="Horizontal" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" name="EquipablesList" class="closed">
+                        <ui:VisualElement name="EquipablesGrid" style="flex-grow: 1; flex-direction: row; flex-wrap: wrap; justify-content: flex-start;"/>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+                <ui:VisualElement name="InventoryRow" style="flex-grow: 0; flex-direction: row;">
+                    <ui:ScrollView mode="Horizontal" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" name="ConsumablesList">
+                        <ui:VisualElement name="ConsumablesGrid" style="flex-grow: 1; flex-direction: row; flex-wrap: wrap; justify-content: flex-start;">
+                            <ui:Instance template="InventorySlot"/>
+                            <ui:Instance template="InventorySlot"/>
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+                <ui:VisualElement name="InventoryRow" style="flex-grow: 0; flex-direction: row;">
+                    <ui:ScrollView mode="Horizontal" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" name="PinnedList" class="closed">
+                        <ui:VisualElement name="PinnedGrid" style="flex-grow: 1; flex-direction: row; flex-wrap: wrap; justify-content: flex-start;"/>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

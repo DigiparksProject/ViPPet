@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Con_Soap
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 0
+  IsConsumable: 1
+  id: 1007
+  displayName: Soap
+  type: 1
+  icon: {fileID: 7388822144124034973, guid: c6b41362d56c5c441a9d069887a83428, type: 3}
+  description: Excellent for cleaning.
+  pinnableToHomescreen: 1
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 8715521112417853064, guid: e6a3f18091c01434bb72585a8fa91091, type: 3}
+  effects:
+  - affectedNeed: 4
+    amount: 80
+  interaction: 1
+  equipmentSlotUsed: 0
+  equipableModelPrefab: {fileID: 0}

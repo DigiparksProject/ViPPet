@@ -1,0 +1,87 @@
+# ---- Unity generated ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Pp]rofilerCaptures/
+/[Rr]ecordings/
+/UIElementsSchema/
+/.utmp/
+/Assets/Plugins/PlasticSCM*
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# ---- IDE / OS ----
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+UpgradeLog.htm
+.DS_Store*
+Thumbs.db
+Desktop.ini
+
+# ---- Plastic SCM ----
+/.plastic/
+*.private
+*.private.meta
+
+# ---- Builds (keys are baked into these - see SECURITY notes) ----
+*.apk
+*.aab
+*.app
+*.unitypackage
+/Test Dev builds/
+crashlytics-build.properties
+
+# ---- Secrets: never commit ----
+/Assets/Resources/Secrets/
+/Assets/Resources/Secrets.meta
+
+# Firebase config (API key + project id)
+/Assets/Resources/google-services.json
+/Assets/Resources/google-services.json.meta
+/Assets/Resources/GoogleService-Info.plist
+/Assets/Resources/GoogleService-Info.plist.meta
+/Assets/StreamingAssets/google-services-desktop.json
+/Assets/StreamingAssets/google-services-desktop.json.meta
+/Assets/Plugins/Android/FirebaseApp.androidlib/res/values/google-services.xml
+
+# Mapbox token
+/Assets/Resources/Mapbox/MapboxConfiguration.txt
+/Assets/Resources/Mapbox/MapboxConfiguration.txt.meta
+
+# Generic
+*.keystore
+*.jks
+*.p12
+*.pem
+*.env
+.env*
+
+# ---- Over GitHub's 100 MB file limit (Firebase Mac/Linux editor libs; Windows doesn't need them) ----
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-*.bundle
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-*.bundle.meta
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-*.so
+/Assets/Firebase/Plugins/x86_64/FirebaseCppApp-*.so.meta
+
+# Claude Code notes
+/CLAUDE.md

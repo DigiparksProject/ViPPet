@@ -1,0 +1,117 @@
+#panelAnimal {
+    flex-grow: 1;
+    flex-direction: column;
+    width: 100%;
+    height: 1800px;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#panelHome {
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    margin-bottom: 200px;
+}
+
+#panelHome.hidden {
+    display: none;
+}
+
+#foodContainer {
+    flex-direction: row;
+    flex-grow: 1;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+#foodContainer .hexBackground {
+    -unity-background-image-tint-color: var(--color--background--white);
+}
+
+#foodContainer .hexChargeFill {
+    -unity-background-image-tint-color: var(--color--primary);
+}
+
+#foodContainer .hexButton {
+    opacity: 0;
+    scale: 0.5;
+    transition-property: opacity, scale;
+    transition-duration: 260ms;
+    transition-timing-function: ease-out;
+}
+
+#foodContainer .active .hexChargeFill {
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 2000ms;
+}
+
+#mainHexButtonsContainer {
+    flex-grow: 1;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainHexButtonsContainer .newBottomTab {
+    width: 116px;
+    opacity: 0;
+    scale: 0.5;
+    transition-property: opacity, scale;
+    transition-duration: 220ms;
+    transition-timing-function: ease-out;
+}
+
+#mainHexButtonsContainer .hexContainer {
+    width: 116px;
+    height: 116px;
+}
+
+#mainHexButtonsContainer .tabIcon {
+    width: 56px;
+    height: 56px;
+}
+
+#mainHexButtonsContainer .newTextLabel {
+    display: none;
+}
+
+
+/* Pops in after an item is used. Sizes to the affected needs, centered by #panelAnimal. */
+#needsPopup {
+    position: absolute;
+    top: 80px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    /* Sides wider than top/bottom: the slanted corners take up to 48px off each side. */
+    padding: 30px 64px;
+    opacity: 0;
+    translate: 0 -40px;
+    transition-property: opacity, translate;
+    transition-duration: 250ms;
+    transition-timing-function: ease-out;
+
+    /* Same colours as #needsStatsContainer in TabStart.uss. */
+    --tilt-fill: rgba(255, 255, 255, 0.9);
+    --tilt-border-color: rgba(124, 141, 166, 0.7);
+    --tilt-border-width: 2;
+    --tilt-shadow-color: rgba(0, 0, 0, 0);
+}
+
+#needsPopup.visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+#needsPopup RadialProgress {
+    width: 128px;
+    height: 128px;
+    margin: 0 16px;
+}

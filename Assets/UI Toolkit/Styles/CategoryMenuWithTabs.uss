@@ -1,0 +1,52 @@
+.tab {
+    background-color: rgb(23, 26, 30);
+    border-top-width: 14px;
+    border-right-width: 14px;
+    border-bottom-width: 0;
+    border-left-width: 14px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-left-color: rgb(23, 26, 30);
+    border-right-color: rgb(23, 26, 30);
+    border-top-color: rgb(23, 26, 30);
+    border-bottom-color: rgb(23, 26, 30);
+    height: 70%;
+    width: 20%;
+    align-items: center;
+    transition-property: height;
+    transition-duration: 200ms;
+}
+
+.tab Image {
+    filter: tint(rgb(0, 0, 0)) invert(0.8);
+}
+
+.tab Label {
+    visibility: hidden;
+}
+
+.tab-selected {
+    background-color: rgb(40, 47, 53);
+    border-left-color: rgb(70, 108, 121);
+    border-right-color: rgb(70, 108, 121);
+    border-top-color: rgb(70, 108, 121);
+    border-bottom-color: rgb(70, 108, 121);
+    border-top-width: 4px;
+    border-right-width: 4px;
+    border-bottom-width: 0;
+    border-left-width: 4px;
+    height: 100%;
+    opacity: 1;
+    transition-property: height;
+    transition-duration: 200ms;
+}
+
+.tab-selected Image {
+    filter: filter();
+}
+
+.tab-selected Label {
+    visibility: visible;
+}

@@ -1,0 +1,15 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Dev/Linus/KarateChopUI.uss?fileID=7433441132597879392&amp;guid=67a0b22d762485d40b9d8210069eb4fb&amp;type=3#KarateChopUI"/>
+    <ui:VisualElement name="ScoreBoardContainer" data-source-type="KarateChopController, Assembly-CSharp" enabled="true" picking-mode="Ignore" class="hidden" style="flex-grow: 1; flex-direction: row; align-items: flex-end; justify-content: space-between; font-size: 60px; margin-bottom: 5%; margin-left: 5%; margin-right: 5%;">
+        <ui:Label name="Time" text="Tid">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="timer" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Label>
+        <ui:Label name="Points" text="Poäng">
+            <Bindings>
+                <ui:DataBinding property="text" data-source-path="points" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Label>
+    </ui:VisualElement>
+</ui:UXML>

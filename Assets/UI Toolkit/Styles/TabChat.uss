@@ -1,0 +1,184 @@
+#tabChatRoot {
+    flex-grow: 1;
+    flex-direction: column;
+    padding: 40px 30px 30px 30px;
+}
+
+/* ---------- Messages ---------- */
+
+/* flex-basis/min-height 0 stop the ScrollView from sizing to its content,
+   which otherwise pushes the input row down as messages pile up. */
+#chatMessages {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-height: 0;
+}
+
+/* Fill at least the viewport and stack messages at the bottom, so the chat
+   grows upward like a messenger until it overflows and starts scrolling.
+   Descendant selector on purpose: Unity 6 wraps the viewport in an extra
+   content-and-vertical-scroll-container, so a child selector never matches. */
+#chatMessages .unity-scroll-view__content-container {
+    min-height: 100%;
+    justify-content: flex-end;
+    padding-bottom: 20px;
+}
+
+.chatMessage {
+    flex-direction: column;
+    max-width: 78%;
+    margin-bottom: 50px;
+}
+
+.chatMessage.user {
+    align-self: flex-end;
+    align-items: flex-end;
+}
+
+.chatMessage.pet {
+    align-self: flex-start;
+    align-items: flex-start;
+}
+
+/* The newest messages (set by TabChatController) keep the left 35% free for the character. */
+.chatMessage.besideCharacter {
+    margin-left: 35%;
+    max-width: 65%;
+}
+
+.chatName {
+    margin: 0 0 -6px 50px;
+    padding: 4px 18px;
+    font-size: 36px;
+    color: var(--color--text);
+    background-color: var(--color--surface);
+    border-radius: var(--border--radius--small) var(--border--radius--small) 0 0;
+}
+
+.chatBubble {
+    padding: 28px 40px;
+    border-width: 4px;
+    border-color: var(--color--secondary);
+    border-radius: var(--border--radius--large);
+}
+
+.chatMessage.user .chatBubble {
+    background-color: rgb(178, 178, 178);
+}
+
+.chatMessage.pet .chatBubble {
+    background-color: var(--color--background--white);
+}
+
+.chatText {
+    margin: 0;
+    padding: 0;
+    font-size: 38px;
+    color: var(--color--text--dark);
+    white-space: normal;
+}
+
+/* Wide enough for ". . ." so the bubble doesn't resize while the dots cycle
+   or when the first short word streams in. */
+.chatMessage.pet .chatText {
+    min-width: 100px;
+}
+
+/* Thinking dots while the vippet "types". */
+.chatText.typing {
+    -unity-font-style: bold;
+    color: var(--color--secondary);
+}
+
+/* Action button inside a pet bubble (e.g. "Quest" after "let's go play!").
+   Built by TabChatController with the BottomTabButton classes; this shrinks it to fit. */
+.chatAction {
+    width: auto;
+    align-self: flex-start;
+    margin: 20px 0 0 0;
+}
+
+.chatAction .hexContainer {
+    width: 100px;
+    height: 100px;
+}
+
+.chatAction .tabIcon {
+    width: 50px;
+    height: 50px;
+}
+
+.chatAction .newTextLabel {
+    font-size: 30px;
+    margin-top: 4px;
+}
+
+/* Rotated square with only two borders forms a V-shaped tail. Drawn after the
+   text so it covers the bubble's bottom border where they overlap. */
+.chatTail {
+    position: absolute;
+    bottom: -20px;
+    width: 36px;
+    height: 36px;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    border-color: var(--color--secondary);
+    rotate: 45deg;
+}
+
+.chatMessage.user .chatTail {
+    right: 60px;
+    background-color: rgb(178, 178, 178);
+}
+
+.chatMessage.pet .chatTail {
+    left: 60px;
+    background-color: var(--color--background--white);
+}
+
+/* ---------- Input row ---------- */
+
+#chatInputRow {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-top: 10px;
+}
+
+#chatInput {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0 20px 0 0;
+}
+
+#chatInput > .unity-text-field__input {
+    min-height: 100px;
+    padding: 0 36px;
+    font-size: 40px;
+    color: var(--color--text--dark);
+    background-color: white;
+    border-width: 3px;
+    border-color: var(--color--secondary);
+    border-radius: 50px;
+}
+
+#chatInput:focus > .unity-text-field__input {
+    border-color: var(--color--primary);
+}
+
+.sendButton .hexButton {
+    width: 130px;
+    height: 130px;
+    margin: 0;
+}
+
+.sendButton .hexBackground.stroke {
+    -unity-background-image-tint-color: var(--color--primary);
+}
+
+.sendButton .hexIcon {
+    width: 64px;
+    height: 64px;
+    background-image: url("project://database/Assets/Resources/Icons/arrow-up.svg");
+}

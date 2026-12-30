@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ItemSlot.uss?fileID=7433441132597879392&amp;guid=fd8cc049d3eb5d2459ca25e8b5bb1819&amp;type=3#ItemSlot"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="InventorySlotWrapper" style="width: 220px; flex-shrink: 0; align-items: center; margin-left: 16px; margin-right: 16px; margin-top: 16px; margin-bottom: 16px;">
+        <ui:Button name="InventorySlot" class="item-slot" style="margin-left: 0; margin-right: 0; margin-top: 0; margin-bottom: 0;">
+            <ui:VisualElement name="TopContainer" style="height: 16%; padding-top: 5%; margin-right: 0%; padding-right: 5%;"/>
+            <ui:VisualElement name="BodyContainer" style="padding-left: 10%; padding-top: 10%; padding-right: 10%; padding-bottom: 10%; flex-grow: 1;">
+                <ui:VisualElement name="" style="width: 100%; height: 100%; aspect-ratio: 1; align-self: center; align-items: center; justify-content: center;">
+                    <ui:Image name="Icon" source="project://database/Assets/Art/Placeholder%20Assets/Icons/apple.svg?fileID=7388822144124034973&amp;guid=00391201b3c054453a92c90a04bf404e&amp;type=3#apple" style="aspect-ratio: 1; height: 100%;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="BottomContainer" style="background-color: rgb(37, 84, 96); height: 16%; align-items: flex-start; justify-content: center; padding-top: 5%; padding-bottom: 5%; padding-left: 15%; border-left-color: rgb(37, 84, 96); border-right-color: rgb(37, 84, 96); border-top-color: rgb(37, 84, 96); border-bottom-color: rgb(37, 84, 96); border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+                <ui:VisualElement name="AmountContainer" style="flex-grow: 1; background-color: rgb(39, 47, 53); justify-content: center;">
+                    <ui:Label name="Amount" text="5" style="color: rgb(255, 255, 255); padding-right: 12px; padding-left: 12px; font-size: 20px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="PinBadge" picking-mode="Ignore" class="hidden pin-badge" style="position: absolute; top: 0; right: 16px; width: 44px; height: 76px; align-items: center; justify-content: center; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px;">
+                <ui:Button name="PinButton" style="background-image: url(&quot;project://database/Assets/Resources/Icons/white_hexagon-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=c13383a8d1386ab4399ee25ebcfadd39&amp;type=3#white_hexagon-svgrepo-com&quot;); align-items: center; justify-content: center; width: 32px; height: 32px; -unity-background-image-tint-color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; padding-left: 0; padding-right: 0; padding-top: 0; padding-bottom: 0; margin-bottom: 0; margin-left: 0; margin-top: 0; margin-right: 0;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/white_hexagon-svgrepo-com.svg?fileID=7388822144124034973&amp;guid=c13383a8d1386ab4399ee25ebcfadd39&amp;type=3#white_hexagon-svgrepo-com" name="HexIconInButton" style="width: 85%; height: 85%; display: flex;"/>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="SelectionBorder" picking-mode="Ignore" class="selectionBorder" style="top: 0; left: 0;"/>
+        </ui:Button>
+        <ui:Button name="UseItemButton" text="Use" class="use-button hidden" style="width: 100%; height: 48px; flex-shrink: 0; margin-top: 12px; margin-left: 0; margin-right: 0; margin-bottom: 0; -unity-font-style: bold; font-size: 24px; border-top-left-radius: 14px; border-top-right-radius: 14px; border-bottom-right-radius: 14px; border-bottom-left-radius: 14px; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-bottom-width: 0; align-items: center; justify-content: center;"/>
+    </ui:VisualElement>
+</ui:UXML>

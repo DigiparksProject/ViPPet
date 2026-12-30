@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/EmoteSpritesStyle.uss?fileID=7433441132597879392&amp;guid=cef0cba7141699e49b2367e322fe3396&amp;type=3#EmoteSpritesStyle"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="Panel" picking-mode="Ignore" style="flex-grow: 0; align-items: flex-end; justify-content: flex-start; align-self: auto; align-content: auto; margin-top: 15%;">
+        <ui:Image source="project://database/Assets/UI%20Toolkit/Icons/chat-bubble.png?fileID=2800000&amp;guid=1b3b2675b5282014e9f1533e641033c7&amp;type=3#chat-bubble" tint-color="rgb(255, 255, 255)" name="Bubble" style="width: 50%; height: 30%; align-items: center; justify-content: flex-start; align-self: flex-end; flex-grow: 1; flex-shrink: 0; display: flex;">
+            <ui:Image source="project://database/Assets/UI%20Toolkit/Icons/pizza-slice.png?fileID=2800000&amp;guid=b583a02029aa13d43a1e25b7da29813d&amp;type=3#pizza-slice" tint-color="rgb(0, 0, 0)" name="Icon" class="icon" style="display: flex;"/>
+        </ui:Image>
+    </ui:VisualElement>
+</ui:UXML>

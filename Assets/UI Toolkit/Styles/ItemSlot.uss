@@ -1,0 +1,89 @@
+.item-slot {
+    border-left-color: rgb(116, 116, 116);
+    border-right-color: rgb(116, 116, 116);
+    border-top-color: rgb(116, 116, 116);
+    border-bottom-color: rgb(116, 116, 116);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding-top: 0%;
+    padding-bottom: 0%;
+    padding-right: 0%;
+    padding-left: 0%;
+    margin-left: 16px;
+    margin-right: 16px;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-between;
+    height: 300px;
+    width: 220px;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.use-button {
+    background-color: var(--color--primary);
+    color: rgb(255, 255, 255);
+}
+
+.selected {
+}
+
+.pin-badge {
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-color: rgb(196, 196, 196);
+    border-right-color: rgb(196, 196, 196);
+    border-bottom-color: rgb(196, 196, 196);
+    border-left-color: rgb(196, 196, 196);
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.pin-badge Image {
+    filter: tint(rgb(196, 196, 196));
+}
+
+.pin-badge.favourited {
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-color: var(--color--primary);
+}
+
+.pin-badge.favourited Image {
+    filter: tint(rgb(255, 255, 255));
+}
+
+.selectionBorder {
+    position: absolute;
+    height: 102%;
+    width: 102%;
+    border-left-color: var(--color--primary);
+    border-right-color: var(--color--primary);
+    border-top-color: var(--color--primary);
+    border-bottom-color: var(--color--primary);
+    border-top-width: 8px;
+    border-right-width: 8px;
+    border-bottom-width: 8px;
+    border-left-width: 8px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    opacity: 0;
+}
+
+.selected .selectionBorder {
+    opacity: 1;
+}
+
+.use-button-unequip-mode {
+    filter: grayscale(1);
+}

@@ -1,0 +1,187 @@
+#tabLevelRoot {
+    flex-grow: 1;
+
+    flex-direction: column;
+    align-items: stretch;
+
+    margin-top: 8%;
+}
+
+#levelStatsContainer {
+    flex-direction: column;
+
+    flex-shrink: 0;
+    padding: 5% 5% 40px 5%;
+
+    background-color: var(--color--surface);
+    border-top-width: 3px;
+    border-top-color: rgb(70, 108, 120);
+}
+
+#statBarsContainer {
+    flex-direction: column;
+    width: 100%;
+}
+
+/* Absolute inside the panel so the tab draws over the panel's top border and looks connected */
+#levelTabsRow {
+    position: absolute;
+    bottom: 100%;
+    left: 5%;
+    right: 5%;
+    margin-bottom: -3px;
+
+    flex-direction: row;
+    align-items: center;
+}
+
+#attributesTab {
+    padding: 22px 44px;
+
+    background-color: var(--color--surface);
+    border-color: rgb(70, 108, 120);
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 0;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+#attributesTabLabel {
+    color: white;
+    font-size: 28px;
+    -unity-font-style: bold;
+    padding: 0;
+    margin: 0;
+}
+
+#attributePointsContainer {
+    flex-direction: row;
+    align-items: center;
+
+    margin-left: 36px;
+    margin-bottom: 16px;
+    padding: 12px 24px;
+
+    background-color: var(--color--surface);
+    border-width: 3px;
+    border-color: rgb(255, 200, 40);
+    border-radius: 16px;
+}
+
+#attributePointsIcon {
+    width: 36px;
+    height: 36px;
+    margin-right: 12px;
+}
+
+#attributePointsLabel {
+    color: white;
+    font-size: 24px;
+    -unity-font-style: bold;
+    padding: 0;
+    margin: 0;
+}
+
+#confirmButtonsContainer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.dialogButton {
+    width: 50%;
+    height: 80px;
+    margin: 0;
+
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+
+    color: white;
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+#cancelButton {
+    background-color: rgb(95, 110, 128);
+}
+
+#confirmButton {
+    margin-bottom: 20px;
+    background-color: var(--color--primary);
+}
+
+.hidden {
+    display: none;
+}
+
+.statRow {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.statLabel {
+    width: 20%;
+    font-size: 20px;
+    unity-font-style: bold;
+    color: rgb(255, 255, 255);
+    unity-text-align: middle-left;
+    padding: 0;
+    margin: 0;
+}
+
+.statValue {
+    width: 10%;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    padding: 0;
+    padding-left: 20px;
+    margin: 0;
+}
+
+.statBar {
+    flex-grow: 1;
+    height: 80px;
+    margin: 0;
+    padding: 0;
+}
+
+.statBar .unity-progress-bar__container {
+    height: 80px;
+    min-height: 80px;
+    max-height: 80px;
+    margin: 0;
+    padding: 0;
+}
+
+.statBar .unity-progress-bar__background {
+    height: 80px;
+    min-height: 80px;
+    border-width: 0;
+    background-color: rgb(85, 85, 85);
+    border-radius: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.statBar .unity-progress-bar__progress {
+    height: 100%;
+    background-color: rgb(0, 162, 255);
+    border-radius: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.statBar .unity-progress-bar__title-container {
+    display: none;
+}
+
+.devButton {
+    margin-left: 30px;
+    flex-grow: 0;
+    align-self: flex-start;
+    width: 25%;
+}

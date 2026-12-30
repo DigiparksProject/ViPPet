@@ -1,0 +1,75 @@
+.hidden {
+    visibility: visible;
+    display: none;
+}
+
+.feedbackLabelBase {
+    -unity-font-definition: url("project://database/Assets/Mapbox/Fonts/OpenSans-Bold.ttf?fileID=12800000&guid=7dfc2e1472ac84e1bb749a8a9f934483&type=3#OpenSans-Bold");
+    -unity-font-style: bold;
+    font-size: 90px;
+    color: rgb(237, 209, 77);
+    -unity-text-outline-width: 5px;
+    -unity-text-outline-color: rgb(80, 80, 80);
+}
+
+.feedbackLabelAnimOnScreen {
+    opacity: 1;
+    scale: 1 1;
+    translate: 7% 0;
+    transition-duration: 1s;
+}
+
+.feedbackLabelAnimOffScreen {
+    opacity: 0;
+    translate: 7% 339px;
+    scale: 0 0 0;
+    transition-duration: 1s;
+}
+
+.chopButton {
+    background-image: resource("Icons/Hit Action Button2");
+    background-color: rgba(255, 0, 0, 0);
+    border-left-color: rgba(149, 149, 149, 0);
+    border-right-color: rgba(149, 149, 149, 0);
+    border-top-color: rgba(149, 149, 149, 0);
+    border-bottom-color: rgba(149, 149, 149, 0);
+    aspect-ratio: 1;
+    height: 230px;
+    transition-duration: 50ms;
+}
+
+
+
+.chopButton:active {
+    height: 260px;
+    transition-duration: 150ms;
+    filter: tint(rgb(115, 115, 115));
+}
+
+.pauseButton {
+    background-color: rgba(188, 188, 188, 0);
+    background-image: resource("Icons/hexagon-white-border-light");
+    aspect-ratio: 1;
+    border-left-color: rgba(149, 149, 149, 0);
+    border-right-color: rgba(149, 149, 149, 0);
+    border-top-color: rgba(149, 149, 149, 0);
+    border-bottom-color: rgba(149, 149, 149, 0);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    -unity-background-image-tint-color: rgb(60, 68, 75);
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    height: 110px;
+}
+
+
+
+.pauseButtonIcon {
+    background-image: resource("Icons/Pause");
+    aspect-ratio: 1;
+    height: 55%;
+}
+
+

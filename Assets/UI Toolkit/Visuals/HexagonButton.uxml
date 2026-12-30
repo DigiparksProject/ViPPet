@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:Button class="hexButton">
+        <ui:VisualElement class="hexBackground stroke" style="background-image: resource(&quot;Icons/hexagon-white-border-gray&quot;);"/>
+        <ui:VisualElement name="chargeFill" class="hexChargeFill" style="background-image: resource(&quot;Icons/white_hexagon-svgrepo-com&quot;);"/>
+        <ui:VisualElement name="icon" class="hexIcon"/>
+        <ui:Label name="label" class="hexLabel"/>
+        <ui:Label name="amountLabel" text="" class="hexAmount"/>
+    </ui:Button>
+</ui:UXML>

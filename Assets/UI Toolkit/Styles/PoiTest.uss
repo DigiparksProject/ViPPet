@@ -1,0 +1,39 @@
+#DistanceIconPoi
+{
+    margin-right: 10px;
+}
+
+#distance-container-poi {
+    display: flex;
+    flex-direction: row;
+
+    background-color: var(--color--secondary);
+    padding-right: 20px;
+    border-bottom-width: 8px;
+    border-bottom-color: black;
+    border-bottom-style: solid;
+}
+
+#DistanceIconPoi {
+    position: absolute;
+    left: -70;
+    top: -25;
+
+    width: 100px;
+    height: 100px;
+    -unity-background-scale-mode: scale-to-fit;   
+}
+
+#DistanceLabelPoi {
+    margin-left: 50px;
+    font-size: 32px;
+    color: white;
+    align-self: center;
+}
+
+#TimeLabelPoi {
+    margin-left: 50px;
+    font-size: 32px;
+    color: white;
+    align-self: center;
+}

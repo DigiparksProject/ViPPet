@@ -1,0 +1,38 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/UIRunner.uss?fileID=7433441132597879392&amp;guid=741af8660f96f4c38ad21547572ef9bf&amp;type=3#UIRunner"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="gameUIRoot" style="flex-grow: 1; width: 100%; flex-direction: column; justify-content: center; align-items: center;">
+        <ui:Label name="ScoreLabel" text="" class="score"/>
+        <ui:Label name="PowerupLabel" text="" class="powerup-text"/>
+        <ui:VisualElement name="powerup-bars" class="powerup-bars">
+            <ui:VisualElement class="powerup-item">
+                <RadialProgress name="ShieldBar" progress="0" color="#B24BF3" class="powerup-radial"/>
+                <ui:VisualElement name="ShieldIcon" class="powerup-icon shield-icon" style="background-image: resource(&quot;Icons/newshield&quot;);"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="powerup-item">
+                <RadialProgress name="SlowMoBar" progress="0" color="#3B82F6" class="powerup-radial"/>
+                <ui:VisualElement name="SlowMoIcon" class="powerup-icon slowmo-icon" style="background-image: resource(&quot;Icons/newglass&quot;);"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="powerup-item">
+                <RadialProgress name="DoubleJumpBar" progress="0" color="#FACC15" class="powerup-radial"/>
+                <ui:VisualElement name="DoubleJumpIcon" class="powerup-icon doublejump-icon" style="background-image: resource(&quot;Icons/newjump&quot;);"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="JumpButtonX2Label" text="x2" class="jump-button-x2" style="display: none;"/>
+        <ui:Button name="JumpButton" class="jump-button">
+            <ui:VisualElement name="JumpButtonIcon" picking-mode="Ignore" class="jump-button-icon"/>
+        </ui:Button>
+    </ui:VisualElement>
+    <ui:VisualElement name="startOverlay" class="start-overlay">
+        <ui:VisualElement class="tutorial-box">
+            <ui:Label text="Luta för att svänga" class="tutorial-title"/>
+            <ui:VisualElement class="tilt-row">
+                <ui:VisualElement name="TiltPhoneIcon" class="tilt-phone"/>
+            </ui:VisualElement>
+            <ui:Label text="Tryck för att hoppa" class="tutorial-text"/>
+            <ui:VisualElement class="jump-icon"/>
+        </ui:VisualElement>
+        <ui:Label text="Klicka här för att starta!" class="tap-hint"/>
+        <ui:Button name="StartGameButton" class="start-fullscreen-button"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,137 @@
+.hidden {
+    display: none;
+}
+
+/* Shield badge, money badge and hex menu are the three direct children,
+   evenly spread across the header. */
+#InventoryHeaderContainer {
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+    flex-direction: row;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+#MoneyContainer {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--color--secondary);
+    padding-right: 20px;
+    border-bottom-width: 8px;
+    border-bottom-color: black;
+    border-bottom-style: solid;
+}
+
+#CoinImage {
+    position: absolute;
+    left: -90;
+    top: -25;
+    width: 128px;
+    height: 128px;
+    margin-right: 12px;
+    padding: 0 0 12px 0;
+    background-color: black;
+    border-radius: 100%;
+}
+
+#MoneyLabel {
+    margin-left: 20px;
+    font-size: 32px;
+    color: white;
+    align-self: center;
+}
+
+/* ---- Shield badge (vippet name + level progress), mirrors the money badge ---- */
+
+#SheildContainer {
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+    background-color: white;
+    /* Pairs with #SheildRadial's margin-left: the pill starts under the shield
+       instead of poking out to its left, while the ring stays put on screen. */
+    margin-left: 60px;
+    padding-right: 40px;
+    border-bottom-width: 8px;
+    border-bottom-color: black;
+    border-bottom-style: solid;
+}
+
+/* In-flow so the white pill just wraps [ring][name] with no dead space behind
+   the ring. Negative vertical margins keep the pill slim while the ring pokes
+   above/below it; the negative left margin pulls the ring ~half its width past
+   the pill edge, so the pill starts behind the shield (offset by #SheildContainer's margin-left). */
+#SheildRadial {
+    width: 135px;
+    height: 135px;
+    margin-left: -80px;
+    margin-top: -48px;
+    margin-bottom: -48px;
+}
+
+/* ~24px gap between the ring and the name - the spacing that felt right. */
+#NameLabel {
+    margin-left: 24px;
+    font-size: 24px;
+    color: black;
+    align-self: center;
+}
+
+/* ---- Header menu ---- */
+
+#TopMenuButton {
+    align-items: center;
+}
+
+#TopMenuButton .hexBackground {
+    -unity-background-image-tint-color: var(--color--secondary);
+}
+
+/* Empty label was reserving vertical space and shoving the icon above center. */
+#TopMenuButton .hexLabel {
+    display: none;
+}
+
+#TopMenuButton .hexIcon {
+    width: 48px;
+    height: 48px;
+    margin: 0;
+}
+
+.menu .hexButton {
+    width: 128px;
+    height: 128px;
+    margin: 0;
+}
+
+#menuButtonsContainer {
+    position: absolute;
+    top: 144px;
+    left: 50%;
+    translate: -50% 0;
+
+    flex-direction: column;
+    align-items: center;
+}
+
+.menuItem .hexButton {
+    width: 110px;
+    height: 110px;
+    margin: 14px 0;
+}
+
+.menuItem {
+    opacity: 1;
+    scale: 1 1;
+
+    transition-property: opacity, scale;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-out;
+}
+
+.hideMenu .menuItem {
+    opacity: 0;
+    scale: 0.5 0.5;
+}

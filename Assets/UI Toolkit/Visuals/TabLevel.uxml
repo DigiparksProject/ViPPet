@@ -1,0 +1,46 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="StatBar" src="project://database/Assets/UI%20Toolkit/Visuals/StatBar.uxml?fileID=9197481963319205126&amp;guid=e6ac2fafe67814b209f346517bc3ffc1&amp;type=3#StatBar"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabLevel.uss?fileID=7433441132597879392&amp;guid=4e5f60718293a4b5c6d7e8f9a0b1c2d3&amp;type=3#TabLevel"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/StatBar.uss?fileID=7433441132597879392&amp;guid=badfdd59a235b4655980758ad2a2bb7d&amp;type=3#StatBar"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="tabLevelRoot">
+        <ui:VisualElement name="TopContainer" style="flex-grow: 0; flex-shrink: 0; flex-direction: row; align-items: center; padding-left: 5%; margin-bottom: 5%;">
+            <ui:VisualElement style="width: 160px; height: 160px; background-color: rgb(39, 47, 53); align-items: center; justify-content: center; border-top-left-radius: 20px; border-top-right-radius: 20px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+                <ui:Image name="LevelIcon" source="project://database/Assets/Resources/Icons/level-icon.svg?fileID=7388822144124034973&amp;guid=5a7693a54011cd5429e7ca6566ae2fef&amp;type=3#level-icon" tint-color="rgb(255, 255, 255)" style="width: 80%; height: 80%;"/>
+            </ui:VisualElement>
+            <ui:Label text="Level Stats" name="LevelHeader" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 60px; -unity-text-outline-width: 3px; -unity-text-outline-color: rgb(0, 0, 0); padding-left: 40px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;"/>
+        <ui:VisualElement name="levelStatsContainer">
+            <ui:VisualElement name="levelTabsRow">
+                <ui:VisualElement name="attributesTab">
+                    <ui:Label text="Attributes" name="attributesTabLabel"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="attributePointsContainer" class="hidden">
+                    <ui:Image name="attributePointsIcon" source="project://database/Assets/Resources/Icons/star.svg?fileID=7388822144124034973&amp;guid=53bd068eecaf4bf6b148afca2b11d6ec&amp;type=3#star" tint-color="rgb(255, 200, 40)"/>
+                    <ui:Label name="attributePointsLabel" text="0 points available"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="statsContainer" class="statRow">
+                <ui:Label text="Level: " class="statLabel"/>
+                <ui:Label name="levelValue" text="0" class="statValue"/>
+                <ui:Label text="XP: " class="statLabel"/>
+                <ui:Label name="xpValue" text="0%" class="statValue"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="debugLevelContainer" class="statRow hidden">
+                <ui:Button text="Add XP" name="addXPButton" class="devButton"/>
+                <ui:Button text="Reset" name="resetProgressButton" class="devButton"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="statBarsContainer">
+                <StatBar name="strengthStat" stat-label="Strength" color="#FF6B35"/>
+                <StatBar name="speedStat" stat-label="Speed" color="#FFD700"/>
+                <StatBar name="charismaStat" stat-label="Charisma" color="#7B68EE"/>
+                <StatBar name="staminaStat" stat-label="Stamina" color="#32CD32"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="confirmButtonsContainer">
+                <ui:Button text="Confirm" name="confirmButton" class="dialogButton"/>
+                <ui:Button text="Cancel" name="cancelButton" class="dialogButton"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

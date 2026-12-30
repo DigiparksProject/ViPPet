@@ -1,0 +1,33 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="HexagonButton" src="project://database/Assets/UI%20Toolkit/Visuals/HexagonButton.uxml?fileID=9197481963319205126&amp;guid=ebadbf3b7ec03e446987674facbd826e&amp;type=3#HexagonButton"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/InventoryHeader.uss?fileID=7433441132597879392&amp;guid=991cefaaf42126b468612ea74d16b83c&amp;type=3#InventoryHeader"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/HexagonButton.uss?fileID=7433441132597879392&amp;guid=41beb0c1b7e85384788b92571dc36199&amp;type=3#HexagonButton"/>
+    <ui:VisualElement data-source-type="InventorySystem, Assembly-CSharp" name="InventoryHeaderContainer">
+        <ui:VisualElement name="SheildContainer" data-source-type="LoadAndSaveManager, Assembly-CSharp">
+            <RadialProgress name="SheildRadial" progress="0" color="#F5A623" icon-scale="0.78"/>
+            <ui:Label text="Rulle" name="NameLabel">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="vippetName" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:VisualElement name="MoneyContainer">
+            <ui:Image name="CoinImage" source="project://database/Assets/Resources/Icons/Coin.svg?fileID=7388822144124034973&amp;guid=d5dff9f42b4024ff78cb924695425459&amp;type=3#Coin" style="flex-grow: 1; width: 100px; height: 100px;"/>
+            <ui:Label text="1000" name="MoneyLabel">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="money" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:VisualElement name="TopMenuButton">
+            <ui:Instance template="HexagonButton" name="menuButton" class="menu"/>
+            <ui:VisualElement name="menuButtonsContainer" class="hideMenu" style="display: none;">
+                <ui:Instance template="HexagonButton" name="menuItem1" class="menuItem hidden"/>
+                <ui:Instance template="HexagonButton" name="menuItem2" class="menuItem hidden"/>
+                <ui:Instance template="HexagonButton" name="menuItem3" class="menuItem"/>
+                <ui:Instance template="HexagonButton" name="menuItem4" class="menuItem"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

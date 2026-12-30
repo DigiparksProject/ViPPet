@@ -1,0 +1,196 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/KarateChop/KarateChopUI.uss?fileID=7433441132597879392&amp;guid=67a0b22d762485d40b9d8210069eb4fb&amp;type=3#KarateChopUI"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/UIRunner.uss?fileID=7433441132597879392&amp;guid=741af8660f96f4c38ad21547572ef9bf&amp;type=3#UIRunner"/>
+    <ui:VisualElement name="TutorialContainer" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.78);">
+        <ui:VisualElement name="TutorialIntroPage" style="flex-grow: 1;">
+            <ui:VisualElement name="DescriptionContainer" style="flex-grow: 1; align-items: center; justify-content: center; padding-left: 10%; padding-right: 10%;">
+                <ui:Image source="project://database/Assets/Resources/Icons/LogOutlined.svg?fileID=7388822144124034973&amp;guid=cb60c8ac6bb1da24d827603c19712871&amp;type=3#LogOutlined" name="Image" style="width: 256px; height: 256px; aspect-ratio: 1;"/>
+                <ui:Label text="Split all the logs as quickly as possible." style="-unity-font-style: bold; font-size: 40px; white-space: normal; -unity-text-align: upper-center; color: rgb(255, 255, 255); margin-top: 5%;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="TutorialIntroButtonsContainer" style="flex-grow: 0; flex-direction: row; margin-bottom: 20%; align-items: center; justify-content: space-evenly; margin-left: 20%; margin-right: 20%;">
+                <ui:Button text="Skip" name="SkipTutorialButton" style="color: rgb(255, 255, 255); aspect-ratio: auto; height: 80px; width: 256px; background-color: rgb(115, 115, 115); font-size: 30px; -unity-font-style: normal; border-top-left-radius: 16px; border-top-right-radius: 16px; border-bottom-right-radius: 16px; border-bottom-left-radius: 16px; background-image: url(&quot;project://database/Assets/Mapbox/Examples/2_AstronautGame/AstronautGame/Building/3YvXH.png?fileID=2800000&amp;guid=1cd3051fbf6150c46bbb8d117deb860b&amp;type=3#3YvXH&quot;); -unity-background-image-tint-color: rgba(255, 255, 255, 0.07); border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px;"/>
+                <ui:Button text="Show Tutorial" name="StartTutorialButton" style="color: rgb(255, 255, 255); aspect-ratio: auto; height: 80px; width: 256px; background-color: rgb(197, 101, 38); font-size: 30px; -unity-font-style: normal; border-top-left-radius: 16px; border-top-right-radius: 16px; border-bottom-right-radius: 16px; border-bottom-left-radius: 16px; background-image: url(&quot;project://database/Assets/Mapbox/Examples/2_AstronautGame/AstronautGame/Building/3YvXH.png?fileID=2800000&amp;guid=1cd3051fbf6150c46bbb8d117deb860b&amp;type=3#3YvXH&quot;); -unity-background-image-tint-color: rgba(255, 255, 255, 0.02); border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); border-top-width: 3px; border-right-width: 3px; border-bottom-width: 3px; border-left-width: 3px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="TutorialFirstPage" class="closed hidden" style="flex-grow: 1; justify-content: center;">
+            <ui:VisualElement style="flex-grow: 2;"/>
+            <ui:VisualElement name="InfoPanel" style="flex-grow: 0; flex-direction: row; align-items: center; margin-left: 10%; margin-right: 10%; justify-content: space-evenly; margin-top: 5%; margin-bottom: 5%;">
+                <ui:Image source="project://database/Assets/Resources/Icons/smartphone.svg?fileID=7388822144124034973&amp;guid=eace5f263e020374e83a13edd43c85c4&amp;type=3#smartphone" style="width: 20%; height: auto; flex-grow: 1; aspect-ratio: 1; filter: invert(1);"/>
+                <ui:Label text="&lt;b&gt;Rotate your phone&lt;/b&gt;&#10;to find the next log to chop." style="color: rgb(255, 255, 255); font-size: 32px; width: 70%; margin-left: 5%; white-space: normal; margin-right: 0; margin-top: 0; margin-bottom: 0;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="InfoPanel" style="flex-grow: 0; flex-direction: row; align-items: center; margin-left: 10%; margin-right: 10%; justify-content: space-evenly; margin-top: 5%; margin-bottom: 5%;">
+                <ui:Image source="project://database/Assets/Resources/Icons/Hit%20Action%20Button.svg?fileID=7388822144124034973&amp;guid=eef35d1d44a43f04c8013ddd1eb630db&amp;type=3#Hit Action Button" style="width: 20%; height: auto; flex-grow: 1; aspect-ratio: 1;"/>
+                <ui:Label text="&lt;b&gt;Wind up chop&lt;/b&gt;&#10;Hold down the button and tilt phone to wind up chop." style="color: rgb(255, 255, 255); font-size: 32px; width: 70%; margin-left: 5%; white-space: normal; margin-right: 0; margin-top: 0; margin-bottom: 0;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="InfoPanel" style="flex-grow: 0; flex-direction: row; align-items: center; margin-left: 10%; margin-right: 10%; justify-content: space-evenly; margin-top: 5%; margin-bottom: 5%;">
+                <ui:Image source="project://database/Assets/Resources/Icons/Phoneupgreen.svg?fileID=7388822144124034973&amp;guid=6053eeba0b0d2e74193d448bb20a8b0b&amp;type=3#Phoneupgreen" style="width: 20%; height: auto; flex-grow: 1; aspect-ratio: 1;"/>
+                <ui:Label text="&lt;b&gt;Hold steady&lt;/b&gt;&#10;Keep tilting at a steady pace for max impact." style="color: rgb(255, 255, 255); font-size: 32px; width: 70%; margin-left: 5%; white-space: normal; margin-right: 0; margin-top: 0; margin-bottom: 0;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="InfoPanel" style="flex-grow: 0; flex-direction: row; align-items: center; margin-left: 10%; margin-right: 10%; justify-content: space-evenly; margin-top: 5%; margin-bottom: 5%;">
+                <ui:Image source="project://database/Assets/Resources/Icons/Hit%20Action%20Button2.svg?fileID=7388822144124034973&amp;guid=c6ddf40bd4c53b646a4e6fe0dd97ff55&amp;type=3#Hit Action Button2" style="width: 20%; height: auto; flex-grow: 1; aspect-ratio: 1;"/>
+                <ui:Label text="&lt;b&gt;Let go to chop!&lt;/b&gt;&#10;Release the button with correct timing to perform a chop." style="color: rgb(255, 255, 255); font-size: 32px; width: 70%; margin-left: 5%; white-space: normal; margin-right: 0; margin-top: 0; margin-bottom: 0;"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 1;"/>
+            <ui:VisualElement name="TutorialIntroButtonsContainer" style="flex-grow: 0; flex-direction: row; margin-bottom: 20%; align-items: center; justify-content: space-evenly; margin-left: 20%; margin-right: 20%;">
+                <ui:Button text="Tap to continue..." name="TutorialFirstPageNextButton" style="font-size: 60px; background-color: rgba(188, 188, 188, 0); -unity-font-style: bold; color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; margin-bottom: 30%;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="GameStartContainer" class="hidden" style="align-items: center; justify-content: center; flex-grow: 1;">
+        <ui:Label text="Let&apos;s go!&#10;" style="flex-grow: 1; color: rgb(255, 255, 255); font-size: 90px; -unity-font-style: bold-and-italic; -unity-text-align: middle-left;"/>
+        <ui:Button text="Click here to start..." name="StartGame" style="font-size: 60px; background-color: rgba(188, 188, 188, 0); -unity-font-style: bold; color: rgb(255, 255, 255); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; margin-bottom: 30%;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="HUDContainer" data-source-type="KarateChopController, Assembly-CSharp" class="hidden" style="flex-grow: 1;">
+        <ui:VisualElement name="HUDTextContainer" style="flex-grow: 1; flex-direction: row; font-size: 50px; -unity-text-align: upper-center; margin-top: 10%; -unity-font-style: bold;">
+            <ui:VisualElement name="TimerColumn" style="flex-grow: 1; align-items: flex-start; margin-left: 10%;">
+                <ui:VisualElement name="TimerContainer" style="flex-grow: 0; width: 250px; height: 120px; background-color: rgb(54, 62, 70); border-left-color: rgb(91, 91, 91); border-right-color: rgb(91, 91, 91); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(91, 91, 91); background-image: url(&quot;project://database/Assets/Mapbox/Examples/2_AstronautGame/AstronautGame/Building/3YvXH.png?fileID=2800000&amp;guid=1cd3051fbf6150c46bbb8d117deb860b&amp;type=3#3YvXH&quot;); -unity-background-image-tint-color: rgba(255, 255, 255, 0.08); border-top-width: 10px; border-bottom-width: 10px; border-top-left-radius: 50px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 50px; flex-direction: row; align-items: center;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/TimerOutlined.svg?fileID=7388822144124034973&amp;guid=05fa5536ff0919f4aaa81a15da496723&amp;type=3#TimerOutlined" style="position: relative; left: -30px; aspect-ratio: 1; height: 100%;"/>
+                    <ui:Label text="999.9" name="ElapsedTimeLabel" style="color: rgb(255, 255, 255); margin-left: 0; padding-left: 0; left: -15px; width: 55%;">
+                        <Bindings>
+                            <ui:DataBinding property="text" data-source-path="timer" binding-mode="ToTarget"/>
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label text="s" style="color: rgb(255, 255, 255); margin-left: 0; padding-left: 0; left: -10px;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="ScoreColumn" style="flex-grow: 1; align-items: center; margin-left: -35%;">
+                <ui:VisualElement name="ScoreContainer" style="flex-grow: 0; width: 250px; height: 120px; background-color: rgb(54, 62, 70); border-left-color: rgb(91, 91, 91); border-right-color: rgb(91, 91, 91); border-top-color: rgb(91, 91, 91); border-bottom-color: rgb(91, 91, 91); background-image: url(&quot;project://database/Assets/Mapbox/Examples/2_AstronautGame/AstronautGame/Building/3YvXH.png?fileID=2800000&amp;guid=1cd3051fbf6150c46bbb8d117deb860b&amp;type=3#3YvXH&quot;); -unity-background-image-tint-color: rgba(255, 255, 255, 0.08); border-top-width: 10px; border-bottom-width: 10px; border-top-left-radius: 50px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 50px; flex-direction: row; align-items: center;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/LogOutlined.svg?fileID=7388822144124034973&amp;guid=cb60c8ac6bb1da24d827603c19712871&amp;type=3#LogOutlined" tint-color="rgb(255, 255, 255)" style="position: relative; left: -30px; aspect-ratio: 1; height: 120%;"/>
+                    <ui:Label text="0" name="CountLabel" style="color: rgb(255, 255, 255); margin-left: 0; padding-left: 0; left: -15px;">
+                        <Bindings>
+                            <ui:DataBinding property="text" data-source-path="points" binding-mode="ToTarget"/>
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label text="/" style="color: rgb(255, 255, 255); margin-left: 0; padding-left: 0; left: -15px;"/>
+                    <ui:Label text="0" name="MaxAmountLabel" style="color: rgb(255, 255, 255); margin-left: 0; padding-left: 0; left: -15px;">
+                        <Bindings>
+                            <ui:DataBinding property="text" data-source-path="blocksToDestroy" binding-mode="ToTarget"/>
+                        </Bindings>
+                    </ui:Label>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="PauseButtonColumn" style="flex-grow: 0; align-items: flex-end; margin-right: 5%;">
+                <ui:Button text="" name="PauseButton" class="pauseButton" style="justify-content: center; align-items: center;">
+                    <ui:Image name="PauseIcon" class="pauseButtonIcon"/>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="ContextSensitiveUIContainer" style="flex-grow: 1; flex-direction: row;">
+            <ui:VisualElement name="FeedbackTextContainer" style="flex-grow: 1; align-items: center; justify-content: flex-end;">
+                <ui:Label text="PERFECT!" name="FeedbackLabel" class="feedbackLabelBase feedbackLabelAnimOnScreen feedbackLabelAnimOffScreen"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="IconsContainer" style="flex-grow: 0; justify-content: flex-end;">
+                <ui:VisualElement name="TiltUpPromptIconContainer" style="height: 60%; align-items: center; display: none; justify-content: flex-end;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/Phoneupgreen.svg?fileID=7388822144124034973&amp;guid=6053eeba0b0d2e74193d448bb20a8b0b&amp;type=3#Phoneupgreen" name="MainIcon" style="flex-grow: 1; aspect-ratio: 1;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="TiltUpWarningIconContainer" style="height: 60%; align-items: center; display: none; justify-content: flex-end;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/Phoneupred.svg?fileID=7388822144124034973&amp;guid=0b56a2c76f5c2a74faf201fd2fb7fee4&amp;type=3#Phoneupred" name="MainIcon" style="flex-grow: 1; aspect-ratio: 1;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="TiltDownWarningIconContainer" style="height: 60%; align-items: center; top: 20%; display: none; justify-content: flex-end;">
+                    <ui:Image source="project://database/Assets/Resources/Icons/Phonedownred.svg?fileID=7388822144124034973&amp;guid=6d4096ef29a94f34c91c22827d6d2c44&amp;type=3#Phonedownred" name="MainIcon" style="flex-grow: 1; aspect-ratio: 1;"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="ButtonContainer" style="flex-grow: 1; justify-content: flex-end; align-items: center; margin-bottom: 15%;">
+            <ui:Button name="ChopButton" class="chopButton"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="GameEndContainer" data-source-type="KarateChopController, Assembly-CSharp" class="hidden" style="flex-grow: 1; align-items: center; justify-content: center;">
+        <ui:VisualElement name="PointsRow" style="flex-direction: row; font-size: 40px;">
+            <ui:Label text="Poäng: " name="PointsDescriptionText"/>
+            <ui:Label text="0" name="PointsValueText">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="points" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:VisualElement name="TimeRow" style="flex-direction: row; font-size: 40px;">
+            <ui:Label text="Tid:" name="TimeDescriptionText"/>
+            <ui:Label text="0" name="TimeValueText">
+                <Bindings>
+                    <ui:DataBinding property="text" data-source-path="timer" binding-mode="ToTarget"/>
+                </Bindings>
+            </ui:Label>
+        </ui:VisualElement>
+        <ui:Button text="Avsluta" name="QuitGame" style="font-size: 60px;"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="PauseOverlay" class="hidden" style="flex-grow: 1; background-color: rgba(0, 0, 0, 0.39); align-items: center; justify-content: center; margin-bottom: 0%; padding-bottom: 10%;">
+        <ui:Label text="PAUSED&#10;" style="color: rgb(255, 255, 255); -unity-font-style: bold; font-size: 140px;"/>
+        <ui:Button text="" name="ResumeButton" style="background-color: rgba(188, 188, 188, 0); background-image: resource(&quot;Icons/hexagon-white-border-light&quot;); aspect-ratio: 1; border-left-color: rgba(149, 149, 149, 0); border-right-color: rgba(149, 149, 149, 0); border-top-color: rgba(149, 149, 149, 0); border-bottom-color: rgba(149, 149, 149, 0); border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; -unity-background-image-tint-color: rgb(60, 68, 75); color: rgb(255, 255, 255); font-size: 50px; height: 15%; background-size: 50% 50%; align-items: center; justify-content: center;">
+            <ui:Image source="project://database/Assets/Art/Placeholder%20Assets/Icons/play.svg?fileID=7388822144124034973&amp;guid=b93cda2b233981c42a73a10717fc6234&amp;type=3#play" style="aspect-ratio: 1; height: 20%;"/>
+        </ui:Button>
+    </ui:VisualElement>
+    <ui:VisualElement name="EndOverlay" data-source-type="KarateChopController, Assembly-CSharp" class="start-overlay end-overlay-tint" style="display: none; background-color: rgba(0, 0, 0, 0.78); color: rgb(255, 255, 255);">
+        <ui:VisualElement name="resultWindow" class="dialog">
+            <ui:VisualElement name="ScoreHero" class="score-hero">
+                <ui:Label name="GameOverScoreLabel" text="XXX" class="score-hero-value">
+                    <Bindings>
+                        <ui:DataBinding property="text" data-source-path="timer" binding-mode="ToTarget"/>
+                    </Bindings>
+                </ui:Label>
+                <ui:Label text="Time" enable-rich-text="true" class="score-hero-unit"/>
+            </ui:VisualElement>
+            <ui:Label name="GameOverLabel" text="Great job!" class="result-title"/>
+            <ui:VisualElement name="ResultStatRow" class="stat-row">
+                <ui:Label text="Your time" class="stat-row-label"/>
+                <ui:VisualElement class="stat-row-value-container">
+                    <ui:Label name="ResultStatValue" text="XXX" class="stat-row-value">
+                        <Bindings>
+                            <ui:DataBinding property="text" data-source-path="timer" binding-mode="ToTarget"/>
+                        </Bindings>
+                    </ui:Label>
+                    <ui:Label text="Time" class="stat-row-unit"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="result-buttons">
+                <ui:Button name="PlayAgainButton" text="Retry"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="LeaderBoardWindow" class="dialog">
+            <ui:Label name="LeaderBoardLabel" text="Result" class="leaderboard-title"/>
+            <ui:VisualElement name="Top3Container" class="leaderboard-list">
+                <ui:VisualElement name="Top1Row" class="leaderboard-row">
+                    <ui:Label text="1" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top1Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top1Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Poäng" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Top2Row" class="leaderboard-row">
+                    <ui:Label text="2" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top2Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top2Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Poäng" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="Top3Row" class="leaderboard-row">
+                    <ui:Label text="3" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label name="Top3Name" text="Player..." class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="Top3Score" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Poäng" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="YourRankRow" class="leaderboard-row leaderboard-row-you" style="display: none;">
+                    <ui:Label name="YourRank" text="--" class="leaderboard-rank"/>
+                    <ui:VisualElement class="leaderboard-avatar"/>
+                    <ui:Label text="Du" class="leaderboard-name"/>
+                    <ui:VisualElement class="leaderboard-score-container">
+                        <ui:Label name="YourScore" text="--" class="leaderboard-score-value"/>
+                        <ui:Label text="Poäng" class="leaderboard-score-unit"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="leaderboard-buttons">
+                <ui:Button name="LeaderboardPlayAgainButton" text="Retry!"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="CloseButtonText" text="Click here to continue!" class="tap-hint" style="display: none;"/>
+        <ui:Button name="CloseButton" class="start-fullscreen-button" style="display: none;"/>
+    </ui:VisualElement>
+</ui:UXML>

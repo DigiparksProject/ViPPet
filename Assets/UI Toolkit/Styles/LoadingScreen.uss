@@ -1,0 +1,25 @@
+.disabled {
+    display: none;
+}
+
+.iconAnimatedStart {
+    transition-duration: 3s;
+    rotate: 0;
+    transition-timing-function: ease-in-sine;
+    transition-property: rotate;
+}
+
+.iconAnimatedEnd {
+    rotate: 359deg;
+    transition-duration: 3s;
+    transition-timing-function: ease-in-sine;
+    transition-property: rotate;
+}
+
+.overlayInvisible {
+    opacity: 0;
+    transition-duration: 1s;
+    transition-timing-function: ease-in-out-cubic;
+}
+
+

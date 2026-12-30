@@ -1,0 +1,94 @@
+.shop-badge {
+    align-self: flex-start;
+    align-items: center;
+    margin-left: 4%;
+    flex-shrink: 0;
+}
+
+.shop-badge-frame {
+    width: 170px;
+    height: 156px;
+    align-items: center;
+    justify-content: center;
+    background-color: #364e59;
+    border-top-width: 9px;
+    border-right-width: 9px;
+    border-bottom-width: 9px;
+    border-left-width: 9px;
+    border-top-color: #142f39;
+    border-right-color: #142f39;
+    border-bottom-color: #142f39;
+    border-left-color: #142f39;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.shop-badge-icon {
+    width: 82%;
+    height: 82%;
+}
+
+.shop-badge-title {
+    margin-top: -35px;
+    margin-bottom: 12px;
+    color: white;
+    -unity-font-definition: url("project://database/Assets/Mapbox/Fonts/ARIBLK.TTF?fileID=12800000&guid=741626b7caaf8bb4ca0b8489dfb13425&type=3#ARIBLK");
+    font-size: 62px;
+}
+
+.shop-title-text {
+    margin: 0;
+    padding: 0;
+}
+
+.shop-title-outline {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    color: #142f39;
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: #142f39;
+}
+
+.shop-list-panel {
+    flex-grow: 1;
+    min-height: 0;
+    background-color: #364e59;
+    background-image: url("project://database/Assets/Resources/Icons/ShopPattern.svg");
+    background-size: 280px 220px;
+    background-repeat: repeat;
+    background-position: left top;
+    border-top-width: 10px;
+    border-top-color: #142f39;
+    padding: 22px 4% 16px;
+}
+
+.shop-category-title {
+    flex-shrink: 0;
+    align-self: center;
+    max-width: 94%;
+    margin: 0 0 24px;
+    padding: 6px 24px;
+    background-color: #5d7e90;
+    border-top-width: 8px;
+    border-right-width: 8px;
+    border-bottom-width: 8px;
+    border-left-width: 8px;
+    border-top-color: #142f39;
+    border-right-color: #142f39;
+    border-bottom-color: #142f39;
+    border-left-color: #142f39;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    color: white;
+    white-space: normal;
+    -unity-font-definition: url("project://database/Assets/Mapbox/Fonts/ARIBLK.TTF?fileID=12800000&guid=741626b7caaf8bb4ca0b8489dfb13425&type=3#ARIBLK");
+    font-size: 60px;
+    -unity-text-align: middle-center;
+}

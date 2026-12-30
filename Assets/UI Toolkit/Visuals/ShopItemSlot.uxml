@@ -1,0 +1,13 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Button name="InventorySlot" class="shop-item-card">
+        <ui:Image name="Icon" class="shop-item-icon" picking-mode="Ignore"/>
+        <ui:VisualElement class="shop-item-info" picking-mode="Ignore">
+            <ui:Label name="ItemName" class="shop-item-name" picking-mode="Ignore"/>
+            <ui:Label name="ItemDescription" class="shop-item-description" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:Button name="BuyButton" class="shop-item-price">
+            <ui:Image name="CostIcon" class="shop-item-coin" source="project://database/Assets/Resources/Icons/Coin.svg?fileID=7388822144124034973&amp;guid=d5dff9f42b4024ff78cb924695425459&amp;type=3#Coin" picking-mode="Ignore"/>
+            <ui:Label name="Cost" class="shop-item-cost" picking-mode="Ignore"/>
+        </ui:Button>
+    </ui:Button>
+</ui:UXML>

@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="BottomTabButton" src="project://database/Assets/UI%20Toolkit/Visuals/BottomTabButton.uxml?fileID=9197481963319205126&amp;guid=19a9adb9bffa11b4fad097f47e8939ea&amp;type=3#BottomTabButton"/>
+    <ui:Template name="InventoryHeader" src="project://database/Assets/UI%20Toolkit/Visuals/InventoryHeader.uxml?fileID=9197481963319205126&amp;guid=77289f4c81509cd49a8c9c757db9de2b&amp;type=3#InventoryHeader"/>
+    <ui:Template name="TutorialOverlay" src="project://database/Assets/UI%20Toolkit/Visuals/TutorialOverlay.uxml?fileID=9197481963319205126&amp;guid=8d2f5b3c0e4a4f6b9c7d1e2f3a4b5c6d&amp;type=3#TutorialOverlay"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/MainUI.uss?fileID=7433441132597879392&amp;guid=3e288444df8737749ac80325dd5b3809&amp;type=3#MainUI"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/BottomTabButton.uss?fileID=7433441132597879392&amp;guid=fafdfb47fef0d5f419b788c17fc71556&amp;type=3#BottomTabButton"/>
+    <ui:VisualElement name="mainRoot" style="flex-grow: 1; width: 100%; flex-direction: column;">
+        <ui:VisualElement name="tabContainer"/>
+        <ui:VisualElement name="bottomNavWrapper">
+            <ui:VisualElement name="bottomNav">
+                <ui:Instance template="BottomTabButton" name="tabWardrobe"/>
+                <ui:Instance template="BottomTabButton" name="tabShop"/>
+                <ui:Instance template="BottomTabButton" name="tabAnimal"/>
+                <ui:Instance template="BottomTabButton" name="tabMap"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Instance template="InventoryHeader" name="inventoryHeaderFloat" data-source-type="InventorySystem, Assembly-CSharp"/>
+        <!-- Last child so it sits above the header and bottom nav. Driven by TutorialController. -->
+        <ui:Instance template="TutorialOverlay" name="tutorialOverlayHost" picking-mode="Ignore" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0;"/>
+    </ui:VisualElement>
+</ui:UXML>

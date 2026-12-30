@@ -1,0 +1,109 @@
+:root {
+    flex-grow: 1;
+}
+
+.closed {
+    display: none;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.inventory-info-header {
+    background-color: var(--color--info-header);
+}
+
+.inventory-lists {
+    background-color: rgb(40, 47, 53);
+    flex-grow: 1;
+    padding-top: 2%;
+    padding-left: 5%;
+    padding-bottom: 0%;
+    padding-right: 5%;
+    border-left-color: rgb(70, 108, 120);
+    border-right-color: rgb(70, 108, 120);
+    border-top-color: rgb(70, 108, 120);
+    border-bottom-color: rgb(70, 108, 120);
+    border-top-width: 3px;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}
+
+.inventory-screen {
+    flex-grow: 1;
+    margin-top: 8%;
+}
+
+.inventory-panel {
+    height: 900px;
+}
+
+.closet-mode .inventory-screen {
+    margin-top: 7%;
+}
+
+.closet-mode .inventory-panel {
+    height: 37%;
+    flex-shrink: 0;
+}
+
+.closet-mode #EquipablesList {
+    flex-grow: 1;
+}
+
+.closet-mode #InfoTextContainer {
+    display: none;
+}
+
+.closet-empty-state {
+    padding-bottom: 16px;
+    flex-grow: 1;
+    min-height: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.closet-empty-message {
+    flex-shrink: 0;
+    margin: 0 0 22px;
+    color: white;
+    font-size: 44px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    rotate: -6deg;
+}
+
+.wardrobe-shop-icon {
+    width: 144px;
+    height: 144px;
+    margin-bottom: 26px;
+}
+
+.wardrobe-shop-button {
+    width: 39%;
+    min-width: 190px;
+    max-width: 400px;
+    min-height: 76px;
+    margin: 0;
+    padding: 8px 16px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color--primary);
+    color: white;
+    font-size: 36px;
+    -unity-font-style: bold;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    border-bottom-left-radius: 14px;
+}
+
+.wardrobe-shop-button:hover {
+    background-color: #d95010;
+}

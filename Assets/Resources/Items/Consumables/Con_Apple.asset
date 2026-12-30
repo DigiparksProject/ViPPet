@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 719bd785b94dbab438e0cba73c7442aa, type: 3}
+  m_Name: Con_Apple
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  IsEquipable: 0
+  IsConsumable: 1
+  id: 1000
+  displayName: Apple
+  type: 1
+  icon: {fileID: 7388822144124034973, guid: 78a07759e5d15e84d9e7ce36e75ecabb, type: 3}
+  description: Satisfies hunger - a bit.
+  pinnableToHomescreen: 1
+  isPinned: 0
+  amount: 1
+  modelPrefab: {fileID: 266557291219958101, guid: 912c656a8f8c25940b6eecdea76fa8ba, type: 3}
+  effects:
+  - affectedNeed: 0
+    amount: 20
+  equipmentSlotUsed: 0
+  equipableModelPrefab: {fileID: 0}

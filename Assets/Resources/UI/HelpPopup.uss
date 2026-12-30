@@ -1,0 +1,104 @@
+/* Help pop-up built by HelpPopup.cs. Lives in Resources so the script can load it without scene wiring.
+   The colour/radius variables come from Variables.uss on the main UI document root. */
+
+.helpPopup {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8%;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+.helpPopup__panel {
+    width: 100%;
+    max-height: 90%;
+    align-items: stretch;
+    padding: 50px;
+    background-color: var(--color--background--white);
+    border-width: 4px;
+    border-color: var(--color--secondary);
+    border-radius: var(--border--radius--large);
+}
+
+.helpPopup__title {
+    margin: 0 60px 24px 60px; /* side margins keep a long title clear of the X */
+    font-size: 56px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+    color: var(--color--text--dark);
+}
+
+/* ScrollView: may shrink below its content height, then it scrolls. */
+.helpPopup__content {
+    flex-shrink: 1;
+}
+
+.helpPopup__intro {
+    margin: 0 0 36px 0;
+    font-size: 38px;
+    -unity-text-align: upper-center;
+    white-space: normal;
+    color: var(--color--text--dark);
+}
+
+.helpPopup__section {
+    margin-bottom: 36px;
+    align-items: stretch;
+}
+
+.helpPopup__heading {
+    margin: 0;
+    font-size: 38px;
+    -unity-text-align: upper-center;
+    white-space: normal;
+    color: var(--color--text--dark);
+}
+
+.helpPopup__info {
+    margin: 4px 0 0 0;
+    font-size: 32px;
+    -unity-text-align: upper-center;
+    white-space: normal;
+    color: var(--color--text--dark);
+}
+
+.helpPopup__links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* A tappable number or website. */
+.helpPopup__link {
+    margin: 6px;
+    padding: 12px 28px;
+    font-size: 34px;
+    -unity-font-style: bold;
+    color: var(--color--text);
+    background-color: var(--color--primary);
+    border-width: 0;
+    border-radius: var(--border--radius--small);
+}
+
+/* Top-right X, styled after .close-button in MapUI.uss (scaled to this pop-up's sizes).
+   Dark glyph because this panel is white, not dark like the map dialog. */
+.helpPopup__close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 72px;
+    height: 72px;
+    margin: 0;
+    padding: 0;
+    font-size: 32px;
+    -unity-text-align: middle-center;
+    color: var(--color--text--dark);
+    background-color: rgba(120, 130, 145, 0.45);
+    border-width: 0;
+    border-radius: 8px;
+}

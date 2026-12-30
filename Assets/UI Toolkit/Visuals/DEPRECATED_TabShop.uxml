@@ -1,0 +1,18 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TabInventory.uss?fileID=7433441132597879392&amp;guid=1949096c954564445803f6722e4a0e6e&amp;type=3#TabInventory"/>
+    <ui:VisualElement name="panelInventory" style="height: 100%; width: 100%; background-color: rgba(230, 175, 76, 0.6); align-items: center;">
+
+        <ui:VisualElement name="infoContainer" style="height: 300px; width: 100%; background-color: rgba(76, 175, 80, 0.9); align-items: stretch;">
+            <ui:Label name="infoLabel" text="This is some info text!" style="font-size: 32px; color: white;"/>
+        </ui:VisualElement>
+
+        <ui:Label text="Inventory Panel" style="font-size: 36px; color: white;"/>
+        <ui:VisualElement name="customToggle" class="customToggle">
+            <ui:Label name="toggleLabel" text="Show Info"/>
+            <ui:VisualElement name="toggleCheckbox" class="checkbox">
+                <ui:Label text="✔" class="checkmark"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:DropdownField name="cameraDropdown" class="cameraDropdown" style="flex-direction: row; justify-content: space-around; align-self: center; align-items: center; width: 90%; height: 120px; margin-bottom: 50px"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/PoiTest.uss?fileID=7433441132597879392&amp;guid=7000c5d16e0f0471691617e7a2290277&amp;type=3#PoiTest"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/Variables.uss?fileID=7433441132597879392&amp;guid=6dab0ca5197de45f8b7521309bf19331&amp;type=3#Variables"/>
+    <ui:VisualElement name="distance-container-poi">
+        <ui:Image name="DistanceIconPoi" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/Icons/GpsPinNew.svg?fileID=7388822144124034973&amp;guid=b9e3ad514d1446549b30712fcdd79ece&amp;type=3#GpsPinNew&quot;);"/>
+        <ui:Label name="DistanceLabelPoi" text="-- m"/>
+        <ui:Label name="TimeLabelPoi" text="-- min" style="display: none;"/>
+    </ui:VisualElement>
+</ui:UXML>

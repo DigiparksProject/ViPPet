@@ -1,0 +1,48 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TestButtons.uss?fileID=7433441132597879392&amp;guid=e9689a45deaf0ac45856897c50f1b3fd&amp;type=3#TestButtons"/>
+    <ui:VisualElement name="LevelSystemButtons" data-source-type="VippetLevelSystem, Assembly-CSharp" class="hidden" style="align-items: flex-start; justify-content: center; flex-direction: row; flex-wrap: wrap; margin-top: 10%; visibility: hidden;">
+        <ui:Button text="Add XP&#10;" name="AddXP" enabled="true" class="button"/>
+        <ui:Button text="Add Str&#10;" name="AddStrength" enabled="false" class="button">
+            <Bindings>
+                <ui:DataBinding property="enabledSelf" data-source-path="attributePointsAvailable" data-source-type="VippetLevelSystem, Assembly-CSharp" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Button>
+        <ui:Button text="Add Spd" name="AddSpeed" enabled="false" class="button">
+            <Bindings>
+                <ui:DataBinding property="enabledSelf" data-source-path="attributePointsAvailable" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Button>
+        <ui:Button text="Add Cha" name="AddCharisma" enabled="false" class="button">
+            <Bindings>
+                <ui:DataBinding property="enabledSelf" data-source-path="attributePointsAvailable" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Button>
+        <ui:Button text="Add Sta" name="AddStamina" enabled="false" class="button">
+            <Bindings>
+                <ui:DataBinding property="enabledSelf" data-source-path="attributePointsAvailable" binding-mode="ToTarget"/>
+            </Bindings>
+        </ui:Button>
+        <ui:Button text="Save Values" name="SaveValues" enabled="true" class="button"/>
+        <ui:Button text="Reset Values" name="ResetValues" enabled="true" class="button"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="EmoteButtonsPanel" class="hidden" style="align-items: flex-start; justify-content: center; flex-direction: row; flex-wrap: wrap;">
+        <ui:Button text="Happy" name="Happy" class="button"/>
+        <ui:Button text="Hungry" name="Hungry" class="button"/>
+        <ui:Button text="Tired" name="Tired" class="button"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="LevelTransitionButtons" class="hidden" style="flex-grow: 0; flex-direction: column; flex-wrap: nowrap; align-items: flex-start; justify-content: flex-start; align-self: flex-start;">
+        <ui:Button text="Main&#10;" name="Main" class="button"/>
+        <ui:Button text="MG 1" name="MiniGame1" class="button"/>
+        <ui:Button text="MG 2" name="MiniGame2" class="button"/>
+        <ui:Button text="MG 3" name="MiniGame3" class="button"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="SavedDataButtons" class="hidden" style="flex-grow: 0; align-items: flex-start; align-self: flex-start;">
+        <ui:Button text="Save PlayerPrefs" name="SaveDataButton" class="button"/>
+        <ui:Button text="Reset PlayerPrefs" name="ResetSavedDataButton" class="button"/>
+    </ui:VisualElement>
+    <ui:VisualElement name="QuestButtons" class="hidden" style="flex-grow: 1; align-items: flex-start; align-self: flex-start; visibility: hidden;">
+        <ui:Button text="Spawn New Quest" name="SpawnNewQuest" style="height: 100px; min-width: 160px; font-size: 30px;"/>
+        <ui:Button text="Complete Quest" name="CompleteQuest" style="height: 100px; min-width: 160px; font-size: 30px;"/>
+        <ui:Button text="Fail Quest" name="FailQuest" style="height: 100px; min-width: 160px; font-size: 30px;"/>
+    </ui:VisualElement>
+</ui:UXML>

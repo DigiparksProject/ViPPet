@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64518444e1ca4c541a5dde1faea64f11, type: 3}
+  m_Name: Variant2
+  m_EditorClassIdentifier: Assembly-CSharp::VippetVariant
+  id: vippet_variant_2
+  variantName: Pearldog
+  variantPrefab: {fileID: 7085136146873166655, guid: c8afde1acd4ad5f47950c515c30e1824, type: 3}
+  eggPrefab: {fileID: 4844579753247156167, guid: ef94dd6128da666499a46ab08cbaccac, type: 3}

@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4482456095217172651
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3704281513639890141}
+  - component: {fileID: 8195569862567771562}
+  - component: {fileID: 6660871272031046744}
+  - component: {fileID: 5823917406123458801}
+  m_Layer: 0
+  m_Name: ViPPetRunner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3704281513639890141
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4482456095217172651}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8195569862567771562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4482456095217172651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d6218da9fdc785478bff8006a2c86bc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  hasSpawnedVippetCustomAppearance: 0
+  isPodiumMode: 0
+--- !u!114 &6660871272031046744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4482456095217172651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1164be2794b9204694754814ef98649, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  vippetVariantPrefab: {fileID: 0}
+  appearance_id: 
+--- !u!114 &5823917406123458801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4482456095217172651}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c65d3d35cbe5352024178bbe205a3c3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  needs: {fileID: 11400000, guid: 1df0be6465738f742bcb522d29ef4870, type: 2}
+  dirtMaterial: {fileID: 2100000, guid: e4840235f1d0d2917bb4ae04ad2d2b0a, type: 2}
+  dirtyBelow: 60
+  veryDirtyBelow: 30
+  fadeSpeed: 1
+  bodyMaterialKeyword: Body
+  previewHygiene: -1
